@@ -1,0 +1,202 @@
+{
+  "actions": {
+    "Gs2Enhance:DeleteProgress": {
+      "domainModel": "Progress",
+      "ezName": "DeleteProgress",
+      "loader": "Progress",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Enhance:DirectEnhance": {
+      "domainModel": "Enhance",
+      "ezName": "Enhance",
+      "loader": "RateModel",
+      "params": [
+        "targetItemSetId",
+        "materials",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "RateModel"
+    },
+    "Gs2Enhance:End": {
+      "domainModel": "Progress",
+      "ezName": "End",
+      "loader": "RateModel",
+      "params": [
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "RateModel"
+    },
+    "Gs2Enhance:Start": {
+      "domainModel": "Progress",
+      "ezName": "Start",
+      "loader": "RateModel",
+      "params": [
+        "targetItemSetId",
+        "materials",
+        "force",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "RateModel"
+    },
+    "Gs2Enhance:Unleash": {
+      "domainModel": "Enhance",
+      "ezName": "Unleash",
+      "loader": "RateModel",
+      "params": [
+        "targetItemSetId",
+        "materials",
+        "recipeName",
+        "recipeMaterials",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "RateModel"
+    }
+  },
+  "loaders": {
+    "Progress": {
+      "standalone": {
+        "className": "Gs2BindEnhanceProgressLoader",
+        "ctor": [
+          "namespaceName"
+        ],
+        "ezType": "Gs2EnhanceEzProgress"
+      }
+    },
+    "RateModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnhanceRateModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2EnhanceEzRateModel",
+          "iterator": "RateModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindEnhanceRateModelLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName"
+        ],
+        "ezType": "Gs2EnhanceEzRateModel"
+      }
+    },
+    "UnleashRateModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnhanceUnleashRateModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2EnhanceEzUnleashRateModel",
+          "iterator": "UnleashRateModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindEnhanceUnleashRateModelLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName"
+        ],
+        "ezType": "Gs2EnhanceEzUnleashRateModel"
+      }
+    },
+    "UnleashRateModel.gradeEntries": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnhanceUnleashRateModelUnleashRateEntryModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "rateName"
+          ],
+          "ezType": "Gs2EnhanceEzUnleashRateEntryModel"
+        }
+      ],
+      "element": "UnleashRateEntryModel",
+      "parent": "UnleashRateModel",
+      "standalone": {
+        "className": "Gs2BindEnhanceUnleashRateModelUnleashRateEntryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName",
+          "unleashRateEntryModelGradeValue"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "unleashRateEntryModelGradeValue"
+        },
+        "ezType": "Gs2EnhanceEzUnleashRateEntryModel"
+      }
+    },
+    "UnleashRateModel.gradeEntries.recipes": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnhanceUnleashRateModelUnleashRateEntryModelUnleashRecipeArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "rateName",
+            "unleashRateEntryModelGradeValue"
+          ],
+          "ezType": "Gs2EnhanceEzUnleashRecipe"
+        }
+      ],
+      "element": "UnleashRecipe",
+      "parent": "UnleashRateModel.gradeEntries",
+      "standalone": {
+        "className": "Gs2BindEnhanceUnleashRateModelUnleashRateEntryModelUnleashRecipeLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName",
+          "unleashRateEntryModelGradeValue",
+          "unleashRecipeName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "unleashRecipeName"
+        },
+        "ezType": "Gs2EnhanceEzUnleashRecipe"
+      }
+    },
+    "UnleashRateModel.gradeEntries.recipes.materials": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnhanceUnleashRateModelUnleashRateEntryModelUnleashRecipeUnleashMaterialArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "rateName",
+            "unleashRateEntryModelGradeValue",
+            "unleashRecipeName"
+          ],
+          "ezType": "Gs2EnhanceEzUnleashMaterial"
+        }
+      ],
+      "element": "UnleashMaterial",
+      "parent": "UnleashRateModel.gradeEntries.recipes",
+      "standalone": {
+        "className": "Gs2BindEnhanceUnleashRateModelUnleashRateEntryModelUnleashRecipeUnleashMaterialLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName",
+          "unleashRateEntryModelGradeValue",
+          "unleashRecipeName",
+          "unleashMaterialName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "unleashMaterialName"
+        },
+        "ezType": "Gs2EnhanceEzUnleashMaterial"
+      }
+    }
+  },
+  "service": "enhance",
+  "unhostedActions": []
+}

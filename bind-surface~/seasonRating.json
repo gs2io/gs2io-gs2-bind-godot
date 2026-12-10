@@ -1,0 +1,84 @@
+{
+  "actions": {
+    "Gs2SeasonRating:Vote": {
+      "domainModel": "Namespace",
+      "ezName": "Vote",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2SeasonRating:VoteMultiple": {
+      "domainModel": "Namespace",
+      "ezName": "VoteMultiple",
+      "loader": null,
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Ballot": {
+      "standalone": {
+        "className": "Gs2BindSeasonRatingBallotLoader",
+        "ctor": [
+          "namespaceName",
+          "seasonName",
+          "sessionName",
+          "numberOfPlayer",
+          "keyId"
+        ],
+        "ezType": "Gs2SeasonRatingEzSignedBallot"
+      }
+    },
+    "SeasonModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindSeasonRatingSeasonModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2SeasonRatingEzSeasonModel",
+          "iterator": "SeasonModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindSeasonRatingSeasonModelLoader",
+        "ctor": [
+          "namespaceName",
+          "seasonName"
+        ],
+        "ezType": "Gs2SeasonRatingEzSeasonModel"
+      }
+    },
+    "SeasonModel.tiers": {
+      "arrays": [
+        {
+          "className": "Gs2BindSeasonRatingSeasonModelTierModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "seasonName"
+          ],
+          "ezType": "Gs2SeasonRatingEzTierModel"
+        }
+      ],
+      "element": "TierModel",
+      "parent": "SeasonModel",
+      "standalone": {
+        "className": "Gs2BindSeasonRatingSeasonModelTierModelLoader",
+        "ctor": [
+          "namespaceName",
+          "seasonName",
+          "tierModelIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "tierModelIndex"
+        },
+        "ezType": "Gs2SeasonRatingEzTierModel"
+      }
+    }
+  },
+  "service": "seasonRating",
+  "unhostedActions": [
+    "Vote",
+    "VoteMultiple"
+  ]
+}

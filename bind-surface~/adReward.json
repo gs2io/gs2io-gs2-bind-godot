@@ -1,0 +1,16 @@
+{
+  "actions": {},
+  "loaders": {
+    "Point": {
+      "standalone": {
+        "className": "Gs2BindAdRewardPointLoader",
+        "ctor": [
+          "namespaceName"
+        ],
+        "ezType": "Gs2AdRewardEzPoint"
+      }
+    }
+  },
+  "service": "adReward",
+  "unhostedActions": []
+}

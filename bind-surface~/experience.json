@@ -1,0 +1,98 @@
+{
+  "actions": {
+    "Gs2Experience:SetLevelSync": {
+      "domainModel": "LevelSync",
+      "ezName": "SetLevelSync",
+      "loader": "LevelSync",
+      "params": [
+        "propertyIds"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "ExperienceModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindExperienceExperienceModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2ExperienceEzExperienceModel",
+          "iterator": "ExperienceModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindExperienceExperienceModelLoader",
+        "ctor": [
+          "namespaceName",
+          "experienceName"
+        ],
+        "ezType": "Gs2ExperienceEzExperienceModel"
+      }
+    },
+    "ExperienceModel.acquireActionRates": {
+      "arrays": [
+        {
+          "className": "Gs2BindExperienceExperienceModelAcquireActionRateArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "experienceName"
+          ],
+          "ezType": "Gs2ExperienceEzAcquireActionRate"
+        }
+      ],
+      "element": "AcquireActionRate",
+      "parent": "ExperienceModel",
+      "standalone": {
+        "className": "Gs2BindExperienceExperienceModelAcquireActionRateLoader",
+        "ctor": [
+          "namespaceName",
+          "experienceName",
+          "acquireActionRateIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionRateIndex"
+        },
+        "ezType": "Gs2ExperienceEzAcquireActionRate"
+      }
+    },
+    "LevelSync": {
+      "standalone": {
+        "className": "Gs2BindExperienceLevelSyncLoader",
+        "ctor": [
+          "namespaceName",
+          "experienceName"
+        ],
+        "ezType": "Gs2ExperienceEzLevelSync"
+      }
+    },
+    "Status": {
+      "arrays": [
+        {
+          "className": "Gs2BindExperienceStatusArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "experienceName"
+          ],
+          "ezType": "Gs2ExperienceEzStatus",
+          "iterator": "Statuses",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindExperienceStatusLoader",
+        "ctor": [
+          "namespaceName",
+          "experienceName",
+          "propertyId"
+        ],
+        "ezType": "Gs2ExperienceEzStatus"
+      }
+    }
+  },
+  "service": "experience",
+  "unhostedActions": []
+}

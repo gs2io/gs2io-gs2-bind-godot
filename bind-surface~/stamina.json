@@ -1,0 +1,99 @@
+{
+  "actions": {
+    "Gs2Stamina:ApplyStamina": {
+      "domainModel": "Stamina",
+      "ezName": "Apply",
+      "loader": "Stamina",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Stamina:ConsumeStamina": {
+      "domainModel": "Stamina",
+      "ezName": "Consume",
+      "loader": "Stamina",
+      "params": [
+        "consumeValue"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Stamina:SetMaxValueByStatus": {
+      "domainModel": "Stamina",
+      "ezName": "SetMaxValue",
+      "loader": "Stamina",
+      "params": [
+        "signedStatusBody",
+        "signedStatusSignature",
+        "keyId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Stamina:SetRecoverIntervalByStatus": {
+      "domainModel": "Stamina",
+      "ezName": "SetRecoverInterval",
+      "loader": "Stamina",
+      "params": [
+        "signedStatusBody",
+        "signedStatusSignature",
+        "keyId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Stamina:SetRecoverValueByStatus": {
+      "domainModel": "Stamina",
+      "ezName": "SetRecoverValue",
+      "loader": "Stamina",
+      "params": [
+        "signedStatusBody",
+        "signedStatusSignature",
+        "keyId"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Stamina": {
+      "arrays": [
+        {
+          "className": "Gs2BindStaminaStaminaArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2StaminaEzStamina",
+          "iterator": "Staminas",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindStaminaStaminaLoader",
+        "ctor": [
+          "namespaceName",
+          "staminaName"
+        ],
+        "ezType": "Gs2StaminaEzStamina"
+      }
+    },
+    "StaminaModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindStaminaStaminaModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2StaminaEzStaminaModel",
+          "iterator": "StaminaModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindStaminaStaminaModelLoader",
+        "ctor": [
+          "namespaceName",
+          "staminaName"
+        ],
+        "ezType": "Gs2StaminaEzStaminaModel"
+      }
+    }
+  },
+  "service": "stamina",
+  "unhostedActions": []
+}

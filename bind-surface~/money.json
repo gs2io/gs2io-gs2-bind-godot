@@ -1,0 +1,28 @@
+{
+  "actions": {
+    "Gs2Money:Withdraw": {
+      "domainModel": "Wallet",
+      "ezName": "Withdraw",
+      "loader": "Wallet",
+      "params": [
+        "count",
+        "paidOnly"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Wallet": {
+      "standalone": {
+        "className": "Gs2BindMoneyWalletLoader",
+        "ctor": [
+          "namespaceName",
+          "slot"
+        ],
+        "ezType": "Gs2MoneyEzWallet"
+      }
+    }
+  },
+  "service": "money",
+  "unhostedActions": []
+}

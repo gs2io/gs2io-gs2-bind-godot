@@ -1,0 +1,62 @@
+{
+  "actions": {
+    "Gs2Limit:CountUp": {
+      "domainModel": "Counter",
+      "ezName": "CountUp",
+      "loader": "Counter",
+      "params": [
+        "countUpValue",
+        "maxValue"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Counter": {
+      "arrays": [
+        {
+          "className": "Gs2BindLimitCounterArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "limitName"
+          ],
+          "ezType": "Gs2LimitEzCounter",
+          "iterator": "Counters",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindLimitCounterLoader",
+        "ctor": [
+          "namespaceName",
+          "limitName",
+          "counterName"
+        ],
+        "ezType": "Gs2LimitEzCounter"
+      }
+    },
+    "LimitModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindLimitLimitModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2LimitEzLimitModel",
+          "iterator": "LimitModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindLimitLimitModelLoader",
+        "ctor": [
+          "namespaceName",
+          "limitName"
+        ],
+        "ezType": "Gs2LimitEzLimitModel"
+      }
+    }
+  },
+  "service": "limit",
+  "unhostedActions": []
+}

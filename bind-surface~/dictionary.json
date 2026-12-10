@@ -1,0 +1,86 @@
+{
+  "actions": {
+    "Gs2Dictionary:AddLikes": {
+      "domainModel": "User",
+      "ezName": "AddLikes",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Dictionary:DeleteLikes": {
+      "domainModel": "User",
+      "ezName": "DeleteLikes",
+      "loader": null,
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Entry": {
+      "arrays": [
+        {
+          "className": "Gs2BindDictionaryEntryArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2DictionaryEzEntry",
+          "iterator": "Entries",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindDictionaryEntryLoader",
+        "ctor": [
+          "namespaceName",
+          "entryModelName"
+        ],
+        "ezType": "Gs2DictionaryEzEntry"
+      }
+    },
+    "EntryModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindDictionaryEntryModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2DictionaryEzEntryModel",
+          "iterator": "EntryModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindDictionaryEntryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "entryModelName"
+        ],
+        "ezType": "Gs2DictionaryEzEntryModel"
+      }
+    },
+    "Like": {
+      "arrays": [
+        {
+          "className": "Gs2BindDictionaryLikeArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2DictionaryEzLike",
+          "iterator": "Likes",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindDictionaryLikeLoader",
+        "ctor": [
+          "namespaceName",
+          "entryModelName"
+        ],
+        "ezType": "Gs2DictionaryEzLike"
+      }
+    }
+  },
+  "service": "dictionary",
+  "unhostedActions": [
+    "AddLikes",
+    "DeleteLikes"
+  ]
+}

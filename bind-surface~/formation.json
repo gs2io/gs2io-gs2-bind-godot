@@ -1,0 +1,319 @@
+{
+  "actions": {
+    "Gs2Formation:DeleteForm": {
+      "domainModel": "Form",
+      "ezName": "DeleteForm",
+      "loader": "Form",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Formation:DeletePropertyForm": {
+      "domainModel": "PropertyForm",
+      "ezName": "DeletePropertyForm",
+      "loader": "PropertyForm",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Formation:SetFormWithSignature": {
+      "domainModel": "Form",
+      "ezName": "SetForm",
+      "loader": "Form",
+      "params": [
+        "slots",
+        "keyId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Formation:SetFormWithVerify": {
+      "domainModel": "Form",
+      "ezName": "SetFormWithVerify",
+      "loader": "Form",
+      "params": [
+        "slots"
+      ],
+      "stampSheet": false,
+      "studioModel": "Form"
+    },
+    "Gs2Formation:SetPropertyFormWithSignature": {
+      "domainModel": "PropertyForm",
+      "ezName": "SetPropertyForm",
+      "loader": "PropertyForm",
+      "params": [
+        "slots",
+        "keyId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Formation:SetPropertyFormWithVerify": {
+      "domainModel": "PropertyForm",
+      "ezName": "SetPropertyFormWithVerify",
+      "loader": "PropertyForm",
+      "params": [
+        "slots"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Form": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationFormArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "moldModelName"
+          ],
+          "ezType": "Gs2FormationEzForm",
+          "iterator": "Forms",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindFormationFormLoader",
+        "ctor": [
+          "namespaceName",
+          "moldModelName",
+          "index"
+        ],
+        "ezType": "Gs2FormationEzForm"
+      }
+    },
+    "Form.slots": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationFormSlotArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "moldModelName",
+            "index"
+          ],
+          "ezType": "Gs2FormationEzSlot"
+        }
+      ],
+      "element": "Slot",
+      "parent": "Form",
+      "standalone": {
+        "className": "Gs2BindFormationFormSlotLoader",
+        "ctor": [
+          "namespaceName",
+          "moldModelName",
+          "index",
+          "slotName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "slotName"
+        },
+        "ezType": "Gs2FormationEzSlot"
+      }
+    },
+    "FormModel": {
+      "standalone": {
+        "className": "Gs2BindFormationFormModelLoader",
+        "ctor": [
+          "namespaceName",
+          "moldModelName"
+        ],
+        "ezType": "Gs2FormationEzFormModel"
+      }
+    },
+    "FormModel.slots": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationFormModelSlotModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "moldModelName"
+          ],
+          "ezType": "Gs2FormationEzSlotModel"
+        }
+      ],
+      "element": "SlotModel",
+      "parent": "FormModel",
+      "standalone": {
+        "className": "Gs2BindFormationFormModelSlotModelLoader",
+        "ctor": [
+          "namespaceName",
+          "moldModelName",
+          "slotModelName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "slotModelName"
+        },
+        "ezType": "Gs2FormationEzSlotModel"
+      }
+    },
+    "Mold": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationMoldArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2FormationEzMold",
+          "iterator": "Molds",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindFormationMoldLoader",
+        "ctor": [
+          "namespaceName",
+          "moldModelName"
+        ],
+        "ezType": "Gs2FormationEzMold"
+      }
+    },
+    "MoldModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationMoldModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2FormationEzMoldModel",
+          "iterator": "MoldModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindFormationMoldModelLoader",
+        "ctor": [
+          "namespaceName",
+          "moldModelName"
+        ],
+        "ezType": "Gs2FormationEzMoldModel"
+      }
+    },
+    "MoldModel.formModel.slots": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationMoldModelFormModelSlotModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "moldModelName"
+          ],
+          "ezType": "Gs2FormationEzSlotModel"
+        }
+      ],
+      "element": "SlotModel",
+      "parent": "MoldModel.formModel",
+      "standalone": {
+        "className": "Gs2BindFormationMoldModelFormModelSlotModelLoader",
+        "ctor": [
+          "namespaceName",
+          "moldModelName",
+          "slotModelName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "slotModelName"
+        },
+        "ezType": "Gs2FormationEzSlotModel"
+      }
+    },
+    "PropertyForm": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationPropertyFormArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "propertyFormModelName"
+          ],
+          "ezType": "Gs2FormationEzPropertyForm",
+          "iterator": "PropertyForms",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindFormationPropertyFormLoader",
+        "ctor": [
+          "namespaceName",
+          "propertyFormModelName",
+          "propertyId"
+        ],
+        "ezType": "Gs2FormationEzPropertyForm"
+      }
+    },
+    "PropertyForm.slots": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationPropertyFormSlotArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "propertyFormModelName",
+            "propertyId"
+          ],
+          "ezType": "Gs2FormationEzSlot"
+        }
+      ],
+      "element": "Slot",
+      "parent": "PropertyForm",
+      "standalone": {
+        "className": "Gs2BindFormationPropertyFormSlotLoader",
+        "ctor": [
+          "namespaceName",
+          "propertyFormModelName",
+          "propertyId",
+          "slotName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "slotName"
+        },
+        "ezType": "Gs2FormationEzSlot"
+      }
+    },
+    "PropertyFormModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationPropertyFormModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2FormationEzPropertyFormModel",
+          "iterator": "PropertyFormModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindFormationPropertyFormModelLoader",
+        "ctor": [
+          "namespaceName",
+          "propertyFormModelName"
+        ],
+        "ezType": "Gs2FormationEzPropertyFormModel"
+      }
+    },
+    "PropertyFormModel.slots": {
+      "arrays": [
+        {
+          "className": "Gs2BindFormationPropertyFormModelSlotModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "propertyFormModelName"
+          ],
+          "ezType": "Gs2FormationEzSlotModel"
+        }
+      ],
+      "element": "SlotModel",
+      "parent": "PropertyFormModel",
+      "standalone": {
+        "className": "Gs2BindFormationPropertyFormModelSlotModelLoader",
+        "ctor": [
+          "namespaceName",
+          "propertyFormModelName",
+          "slotModelName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "slotModelName"
+        },
+        "ezType": "Gs2FormationEzSlotModel"
+      }
+    }
+  },
+  "service": "formation",
+  "unhostedActions": []
+}

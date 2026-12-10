@@ -1,0 +1,123 @@
+{
+  "actions": {
+    "Gs2Money2:AllocateSubscriptionStatus": {
+      "domainModel": "User",
+      "ezName": "AllocateSubscriptionStatus",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Money2:TakeoverSubscriptionStatus": {
+      "domainModel": "User",
+      "ezName": "TakeOverSubscriptionStatus",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Money2:Withdraw": {
+      "domainModel": "Wallet",
+      "ezName": "Withdraw",
+      "loader": "Wallet",
+      "params": [
+        "withdrawCount",
+        "paidOnly"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "StoreContentModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindMoney2StoreContentModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2Money2EzStoreContentModel",
+          "iterator": "StoreContentModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMoney2StoreContentModelLoader",
+        "ctor": [
+          "namespaceName",
+          "contentName"
+        ],
+        "ezType": "Gs2Money2EzStoreContentModel"
+      }
+    },
+    "SubscriptionStatus": {
+      "arrays": [
+        {
+          "className": "Gs2BindMoney2SubscriptionStatusArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2Money2EzSubscriptionStatus",
+          "iterator": "SubscriptionStatuses",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMoney2SubscriptionStatusLoader",
+        "ctor": [
+          "namespaceName",
+          "contentName"
+        ],
+        "ezType": "Gs2Money2EzSubscriptionStatus"
+      }
+    },
+    "SubscriptionStatus.detail": {
+      "arrays": [
+        {
+          "className": "Gs2BindMoney2SubscriptionStatusSubscribeTransactionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "contentName"
+          ],
+          "ezType": "Gs2Money2EzSubscribeTransaction"
+        }
+      ],
+      "element": "SubscribeTransaction",
+      "parent": "SubscriptionStatus",
+      "standalone": {
+        "className": "Gs2BindMoney2SubscriptionStatusSubscribeTransactionLoader",
+        "ctor": [
+          "namespaceName",
+          "contentName",
+          "subscribeTransactionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "subscribeTransactionIndex"
+        },
+        "ezType": "Gs2Money2EzSubscribeTransaction"
+      }
+    },
+    "Wallet": {
+      "arrays": [
+        {
+          "className": "Gs2BindMoney2WalletArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2Money2EzWallet",
+          "iterator": "Wallets",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMoney2WalletLoader",
+        "ctor": [
+          "namespaceName",
+          "slot"
+        ],
+        "ezType": "Gs2Money2EzWallet"
+      }
+    }
+  },
+  "service": "money2",
+  "unhostedActions": [
+    "AllocateSubscriptionStatus",
+    "TakeOverSubscriptionStatus"
+  ]
+}

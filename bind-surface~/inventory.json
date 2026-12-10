@@ -1,0 +1,257 @@
+{
+  "actions": {
+    "Gs2Inventory:ConsumeBigItem": {
+      "domainModel": "BigItem",
+      "ezName": "ConsumeBigItem",
+      "loader": "BigItem",
+      "params": [
+        "consumeCount"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Inventory:ConsumeItemSet": {
+      "domainModel": "ItemSet",
+      "ezName": "Consume",
+      "loader": "ItemSet",
+      "params": [
+        "consumeCount"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Inventory:ConsumeSimpleItems": {
+      "domainModel": "SimpleInventory",
+      "ezName": "ConsumeSimpleItems",
+      "loader": null,
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "BigInventoryModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventoryBigInventoryModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2InventoryEzBigInventoryModel",
+          "iterator": "BigInventoryModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventoryBigInventoryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName"
+        ],
+        "ezType": "Gs2InventoryEzBigInventoryModel"
+      }
+    },
+    "BigItem": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventoryBigItemArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "inventoryName"
+          ],
+          "ezType": "Gs2InventoryEzBigItem",
+          "iterator": "BigItems",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventoryBigItemLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName",
+          "itemName"
+        ],
+        "ezType": "Gs2InventoryEzBigItem"
+      }
+    },
+    "BigItemModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventoryBigItemModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "inventoryName"
+          ],
+          "ezType": "Gs2InventoryEzBigItemModel",
+          "iterator": "BigItemModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventoryBigItemModelLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName",
+          "itemName"
+        ],
+        "ezType": "Gs2InventoryEzBigItemModel"
+      }
+    },
+    "Inventory": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventoryInventoryArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2InventoryEzInventory",
+          "iterator": "Inventories",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventoryInventoryLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName"
+        ],
+        "ezType": "Gs2InventoryEzInventory"
+      }
+    },
+    "InventoryModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventoryInventoryModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2InventoryEzInventoryModel",
+          "iterator": "InventoryModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventoryInventoryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName"
+        ],
+        "ezType": "Gs2InventoryEzInventoryModel"
+      }
+    },
+    "ItemModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventoryItemModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "inventoryName"
+          ],
+          "ezType": "Gs2InventoryEzItemModel",
+          "iterator": "ItemModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventoryItemModelLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName",
+          "itemName"
+        ],
+        "ezType": "Gs2InventoryEzItemModel"
+      }
+    },
+    "ItemSet": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventoryItemSetArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "inventoryName"
+          ],
+          "ezType": "Gs2InventoryEzItemSet",
+          "iterator": "ItemSets",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventoryItemSetLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName",
+          "itemName",
+          "itemSetName"
+        ],
+        "ezType": "Gs2InventoryEzItemSet"
+      }
+    },
+    "SimpleInventoryModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventorySimpleInventoryModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2InventoryEzSimpleInventoryModel",
+          "iterator": "SimpleInventoryModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventorySimpleInventoryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName"
+        ],
+        "ezType": "Gs2InventoryEzSimpleInventoryModel"
+      }
+    },
+    "SimpleItem": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventorySimpleItemArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "inventoryName"
+          ],
+          "ezType": "Gs2InventoryEzSimpleItem",
+          "iterator": "SimpleItems",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventorySimpleItemLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName",
+          "itemName"
+        ],
+        "ezType": "Gs2InventoryEzSimpleItem"
+      }
+    },
+    "SimpleItemModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindInventorySimpleItemModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "inventoryName"
+          ],
+          "ezType": "Gs2InventoryEzSimpleItemModel",
+          "iterator": "SimpleItemModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInventorySimpleItemModelLoader",
+        "ctor": [
+          "namespaceName",
+          "inventoryName",
+          "itemName"
+        ],
+        "ezType": "Gs2InventoryEzSimpleItemModel"
+      }
+    }
+  },
+  "service": "inventory",
+  "unhostedActions": [
+    "ConsumeSimpleItems"
+  ]
+}

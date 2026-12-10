@@ -1,0 +1,26 @@
+{
+  "actions": {
+    "Gs2Realtime:Now": {
+      "domainModel": null,
+      "ezName": "Now",
+      "loader": null,
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Room": {
+      "standalone": {
+        "className": "Gs2BindRealtimeRoomLoader",
+        "ctor": [
+          "namespaceName",
+          "roomName"
+        ],
+        "ezType": "Gs2RealtimeEzRoom"
+      }
+    }
+  },
+  "service": "realtime",
+  "unhostedActions": [
+    "Now"
+  ]
+}

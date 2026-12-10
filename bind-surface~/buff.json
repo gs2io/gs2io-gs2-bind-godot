@@ -1,0 +1,91 @@
+{
+  "actions": {
+    "Gs2Buff:ApplyBuff": {
+      "domainModel": "Buff",
+      "ezName": "ApplyBuff",
+      "loader": null,
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "BuffEntryModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindBuffBuffEntryModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2BuffEzBuffEntryModel",
+          "iterator": "BuffEntryModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindBuffBuffEntryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "buffEntryName"
+        ],
+        "ezType": "Gs2BuffEzBuffEntryModel"
+      }
+    },
+    "BuffEntryModel.targetAction.conditionGrns": {
+      "arrays": [
+        {
+          "className": "Gs2BindBuffBuffEntryModelBuffTargetActionBuffTargetGrnArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "buffEntryName"
+          ],
+          "ezType": "Gs2BuffEzBuffTargetGrn"
+        }
+      ],
+      "element": "BuffTargetGrn",
+      "parent": "BuffEntryModel.targetAction",
+      "standalone": {
+        "className": "Gs2BindBuffBuffEntryModelBuffTargetActionBuffTargetGrnLoader",
+        "ctor": [
+          "namespaceName",
+          "buffEntryName",
+          "buffTargetGrnIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "buffTargetGrnIndex"
+        },
+        "ezType": "Gs2BuffEzBuffTargetGrn"
+      }
+    },
+    "BuffEntryModel.targetModel.conditionGrns": {
+      "arrays": [
+        {
+          "className": "Gs2BindBuffBuffEntryModelBuffTargetModelBuffTargetGrnArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "buffEntryName"
+          ],
+          "ezType": "Gs2BuffEzBuffTargetGrn"
+        }
+      ],
+      "element": "BuffTargetGrn",
+      "parent": "BuffEntryModel.targetModel",
+      "standalone": {
+        "className": "Gs2BindBuffBuffEntryModelBuffTargetModelBuffTargetGrnLoader",
+        "ctor": [
+          "namespaceName",
+          "buffEntryName",
+          "buffTargetGrnIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "buffTargetGrnIndex"
+        },
+        "ezType": "Gs2BuffEzBuffTargetGrn"
+      }
+    }
+  },
+  "service": "buff",
+  "unhostedActions": [
+    "ApplyBuff"
+  ]
+}

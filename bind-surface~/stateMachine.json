@@ -1,0 +1,137 @@
+{
+  "actions": {
+    "Gs2StateMachine:Emit": {
+      "domainModel": "Status",
+      "ezName": "Emit",
+      "loader": "Status",
+      "params": [
+        "eventName",
+        "args"
+      ],
+      "stampSheet": false
+    },
+    "Gs2StateMachine:ExitStateMachine": {
+      "domainModel": "Status",
+      "ezName": "Exit",
+      "loader": "Status",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2StateMachine:Report": {
+      "domainModel": "Status",
+      "ezName": "Report",
+      "loader": "Status",
+      "params": [
+        "events"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Status": {
+      "arrays": [
+        {
+          "className": "Gs2BindStateMachineStatusArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "status"
+          ],
+          "ezType": "Gs2StateMachineEzStatus",
+          "iterator": "Statuses",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindStateMachineStatusLoader",
+        "ctor": [
+          "namespaceName",
+          "statusName"
+        ],
+        "ezType": "Gs2StateMachineEzStatus"
+      }
+    },
+    "Status.randomStatus.used": {
+      "arrays": [
+        {
+          "className": "Gs2BindStateMachineStatusRandomStatusRandomUsedArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "statusName"
+          ],
+          "ezType": "Gs2StateMachineEzRandomUsed"
+        }
+      ],
+      "element": "RandomUsed",
+      "parent": "Status.randomStatus",
+      "standalone": {
+        "className": "Gs2BindStateMachineStatusRandomStatusRandomUsedLoader",
+        "ctor": [
+          "namespaceName",
+          "statusName",
+          "randomUsedCategory"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "randomUsedCategory"
+        },
+        "ezType": "Gs2StateMachineEzRandomUsed"
+      }
+    },
+    "Status.stacks": {
+      "arrays": [
+        {
+          "className": "Gs2BindStateMachineStatusStackEntryArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "statusName"
+          ],
+          "ezType": "Gs2StateMachineEzStackEntry"
+        }
+      ],
+      "element": "StackEntry",
+      "parent": "Status",
+      "standalone": {
+        "className": "Gs2BindStateMachineStatusStackEntryLoader",
+        "ctor": [
+          "namespaceName",
+          "statusName",
+          "stackEntryIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "stackEntryIndex"
+        },
+        "ezType": "Gs2StateMachineEzStackEntry"
+      }
+    },
+    "Status.variables": {
+      "arrays": [
+        {
+          "className": "Gs2BindStateMachineStatusVariableArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "statusName"
+          ],
+          "ezType": "Gs2StateMachineEzVariable"
+        }
+      ],
+      "element": "Variable",
+      "parent": "Status",
+      "standalone": {
+        "className": "Gs2BindStateMachineStatusVariableLoader",
+        "ctor": [
+          "namespaceName",
+          "statusName",
+          "variableIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "variableIndex"
+        },
+        "ezType": "Gs2StateMachineEzVariable"
+      }
+    }
+  },
+  "service": "stateMachine",
+  "unhostedActions": []
+}

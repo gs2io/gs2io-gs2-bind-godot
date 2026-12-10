@@ -1,0 +1,141 @@
+{
+  "actions": {
+    "Gs2SkillTree:Release": {
+      "domainModel": "Status",
+      "ezName": "Release",
+      "loader": "NodeModel",
+      "params": [
+        "propertyId",
+        "nodeModelNames"
+      ],
+      "stampSheet": true,
+      "studioModel": "NodeModel"
+    },
+    "Gs2SkillTree:Reset": {
+      "domainModel": "Status",
+      "ezName": "Reset",
+      "loader": "NodeModel",
+      "params": [
+        "propertyId"
+      ],
+      "stampSheet": true,
+      "studioModel": "NodeModel"
+    }
+  },
+  "loaders": {
+    "NodeModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindSkillTreeNodeModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2SkillTreeEzNodeModel",
+          "iterator": "NodeModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindSkillTreeNodeModelLoader",
+        "ctor": [
+          "namespaceName",
+          "nodeModelName"
+        ],
+        "ezType": "Gs2SkillTreeEzNodeModel"
+      }
+    },
+    "NodeModel.releaseConsumeActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindSkillTreeNodeModelConsumeActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "nodeModelName"
+          ],
+          "ezType": "Gs2EzConsumeAction"
+        }
+      ],
+      "element": "ConsumeAction",
+      "parent": "NodeModel",
+      "standalone": {
+        "className": "Gs2BindSkillTreeNodeModelConsumeActionLoader",
+        "ctor": [
+          "namespaceName",
+          "nodeModelName",
+          "consumeActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "consumeActionIndex"
+        },
+        "ezType": "Gs2EzConsumeAction"
+      }
+    },
+    "NodeModel.releaseVerifyActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindSkillTreeNodeModelVerifyActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "nodeModelName"
+          ],
+          "ezType": "Gs2EzVerifyAction"
+        }
+      ],
+      "element": "VerifyAction",
+      "parent": "NodeModel",
+      "standalone": {
+        "className": "Gs2BindSkillTreeNodeModelVerifyActionLoader",
+        "ctor": [
+          "namespaceName",
+          "nodeModelName",
+          "verifyActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "verifyActionIndex"
+        },
+        "ezType": "Gs2EzVerifyAction"
+      }
+    },
+    "Status": {
+      "standalone": {
+        "className": "Gs2BindSkillTreeStatusLoader",
+        "ctor": [
+          "namespaceName",
+          "propertyId"
+        ],
+        "ezType": "Gs2SkillTreeEzStatus"
+      }
+    },
+    "Status.revertAcquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindSkillTreeStatusAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "propertyId"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "Status",
+      "standalone": {
+        "className": "Gs2BindSkillTreeStatusAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "propertyId",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    }
+  },
+  "service": "skillTree",
+  "unhostedActions": []
+}

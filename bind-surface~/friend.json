@@ -1,0 +1,227 @@
+{
+  "actions": {
+    "Gs2Friend:AcceptRequest": {
+      "domainModel": "ReceiveFriendRequest",
+      "ezName": "Accept",
+      "loader": "ReceiveFriendRequest",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Friend:DeleteFriend": {
+      "domainModel": "Friend",
+      "ezName": "DeleteFriend",
+      "loader": "FriendUser",
+      "params": [],
+      "stampSheet": false,
+      "studioModel": "FriendUser"
+    },
+    "Gs2Friend:DeleteRequest": {
+      "domainModel": "SendFriendRequest",
+      "ezName": "DeleteRequest",
+      "loader": "SendFriendRequest",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Friend:Follow": {
+      "domainModel": "Follow",
+      "ezName": "Follow",
+      "loader": "FollowUser",
+      "params": [],
+      "stampSheet": false,
+      "studioModel": "FollowUser"
+    },
+    "Gs2Friend:RegisterBlackList": {
+      "domainModel": "BlackList",
+      "ezName": "RegisterBlackList",
+      "loader": "BlackList",
+      "params": [
+        "targetUserId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Friend:RejectRequest": {
+      "domainModel": "ReceiveFriendRequest",
+      "ezName": "Reject",
+      "loader": "ReceiveFriendRequest",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Friend:SendRequest": {
+      "domainModel": "User",
+      "ezName": "SendRequest",
+      "loader": "SendFriendRequest",
+      "params": [
+        "withProfile"
+      ],
+      "stampSheet": false,
+      "studioModel": "SendFriendRequest"
+    },
+    "Gs2Friend:Unfollow": {
+      "domainModel": "FollowUser",
+      "ezName": "Unfollow",
+      "loader": "FollowUser",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Friend:UnregisterBlackList": {
+      "domainModel": "BlackList",
+      "ezName": "UnregisterBlackList",
+      "loader": "BlackList",
+      "params": [
+        "targetUserId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Friend:UpdateProfile": {
+      "domainModel": "Profile",
+      "ezName": "UpdateProfile",
+      "loader": "Profile",
+      "params": [
+        "publicProfile",
+        "followerProfile",
+        "friendProfile"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "BlackList": {
+      "standalone": {
+        "className": "Gs2BindFriendBlackListLoader",
+        "ctor": [
+          "namespaceName"
+        ],
+        "ezType": "Gs2FriendEzBlackList"
+      }
+    },
+    "FollowUser": {
+      "arrays": [
+        {
+          "className": "Gs2BindFriendFollowUserArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "withProfile"
+          ],
+          "defaults": {
+            "withProfile": false
+          },
+          "ezType": "Gs2FriendEzFollowUser",
+          "iterator": "Follows",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindFriendFollowUserLoader",
+        "ctor": [
+          "namespaceName",
+          "targetUserId",
+          "withProfile"
+        ],
+        "defaults": {
+          "withProfile": false
+        },
+        "ezType": "Gs2FriendEzFollowUser"
+      }
+    },
+    "FriendUser": {
+      "arrays": [
+        {
+          "className": "Gs2BindFriendFriendUserArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "withProfile"
+          ],
+          "defaults": {
+            "withProfile": false
+          },
+          "ezType": "Gs2FriendEzFriendUser",
+          "iterator": "Friends",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindFriendFriendUserLoader",
+        "ctor": [
+          "namespaceName",
+          "targetUserId",
+          "withProfile"
+        ],
+        "defaults": {
+          "withProfile": false
+        },
+        "ezType": "Gs2FriendEzFriendUser"
+      }
+    },
+    "Profile": {
+      "standalone": {
+        "className": "Gs2BindFriendProfileLoader",
+        "ctor": [
+          "namespaceName"
+        ],
+        "ezType": "Gs2FriendEzProfile"
+      }
+    },
+    "PublicProfile": {
+      "standalone": {
+        "className": "Gs2BindFriendPublicProfileLoader",
+        "ctor": [
+          "namespaceName",
+          "userId"
+        ],
+        "ezType": "Gs2FriendEzPublicProfile"
+      }
+    },
+    "ReceiveFriendRequest": {
+      "arrays": [
+        {
+          "className": "Gs2BindFriendReceiveFriendRequestArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "withProfile"
+          ],
+          "defaults": {
+            "withProfile": false
+          },
+          "ezType": "Gs2FriendEzFriendRequest",
+          "iterator": "ReceiveRequests",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindFriendReceiveFriendRequestLoader",
+        "ctor": [
+          "namespaceName",
+          "fromUserId"
+        ],
+        "ezType": "Gs2FriendEzFriendRequest"
+      }
+    },
+    "SendFriendRequest": {
+      "arrays": [
+        {
+          "className": "Gs2BindFriendSendFriendRequestArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "withProfile"
+          ],
+          "defaults": {
+            "withProfile": false
+          },
+          "ezType": "Gs2FriendEzFriendRequest",
+          "iterator": "SendRequests",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindFriendSendFriendRequestLoader",
+        "ctor": [
+          "namespaceName",
+          "targetUserId"
+        ],
+        "ezType": "Gs2FriendEzFriendRequest"
+      }
+    }
+  },
+  "service": "friend",
+  "unhostedActions": []
+}

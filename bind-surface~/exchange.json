@@ -1,0 +1,260 @@
+{
+  "actions": {
+    "Gs2Exchange:Acquire": {
+      "domainModel": "Await",
+      "ezName": "Acquire",
+      "loader": "RateModel",
+      "params": [
+        "awaitName"
+      ],
+      "stampSheet": true,
+      "studioModel": "RateModel"
+    },
+    "Gs2Exchange:CancelAwait": {
+      "domainModel": "Await",
+      "ezName": "CancelAwait",
+      "loader": "RateModel",
+      "params": [
+        "awaitName",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "RateModel"
+    },
+    "Gs2Exchange:DeleteAwait": {
+      "domainModel": "Await",
+      "ezName": "DeleteAwait",
+      "loader": "Await",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Exchange:Exchange": {
+      "domainModel": "Exchange",
+      "ezName": "Exchange",
+      "fakeReceiptVariant": {
+        "methodName": "exchange_with_fake_receipt"
+      },
+      "loader": "RateModel",
+      "params": [
+        "count",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "RateModel"
+    },
+    "Gs2Exchange:IncrementalExchange": {
+      "domainModel": "Exchange",
+      "ezName": "IncrementalExchange",
+      "loader": "IncrementalRateModel",
+      "params": [
+        "count",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "IncrementalRateModel"
+    }
+  },
+  "loaders": {
+    "Await": {
+      "arrays": [
+        {
+          "className": "Gs2BindExchangeAwaitArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "rateName"
+          ],
+          "ezType": "Gs2ExchangeEzAwait",
+          "iterator": "Awaits",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindExchangeAwaitLoader",
+        "ctor": [
+          "namespaceName",
+          "awaitName"
+        ],
+        "ezType": "Gs2ExchangeEzAwait"
+      }
+    },
+    "Await.config": {
+      "arrays": [
+        {
+          "className": "Gs2BindExchangeAwaitConfigArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "awaitName"
+          ],
+          "ezType": "Gs2ExchangeEzConfig"
+        }
+      ],
+      "element": "Config",
+      "parent": "Await",
+      "standalone": {
+        "className": "Gs2BindExchangeAwaitConfigLoader",
+        "ctor": [
+          "namespaceName",
+          "awaitName",
+          "configKey"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "configKey"
+        },
+        "ezType": "Gs2ExchangeEzConfig"
+      }
+    },
+    "IncrementalRateModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindExchangeIncrementalRateModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2ExchangeEzIncrementalRateModel",
+          "iterator": "IncrementalRateModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindExchangeIncrementalRateModelLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName"
+        ],
+        "ezType": "Gs2ExchangeEzIncrementalRateModel"
+      }
+    },
+    "IncrementalRateModel.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindExchangeIncrementalRateModelAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "rateName"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "IncrementalRateModel",
+      "standalone": {
+        "className": "Gs2BindExchangeIncrementalRateModelAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "RateModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindExchangeRateModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2ExchangeEzRateModel",
+          "iterator": "RateModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindExchangeRateModelLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName"
+        ],
+        "ezType": "Gs2ExchangeEzRateModel"
+      }
+    },
+    "RateModel.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindExchangeRateModelAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "rateName"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "RateModel",
+      "standalone": {
+        "className": "Gs2BindExchangeRateModelAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "RateModel.consumeActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindExchangeRateModelConsumeActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "rateName"
+          ],
+          "ezType": "Gs2EzConsumeAction"
+        }
+      ],
+      "element": "ConsumeAction",
+      "parent": "RateModel",
+      "standalone": {
+        "className": "Gs2BindExchangeRateModelConsumeActionLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName",
+          "consumeActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "consumeActionIndex"
+        },
+        "ezType": "Gs2EzConsumeAction"
+      }
+    },
+    "RateModel.verifyActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindExchangeRateModelVerifyActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "rateName"
+          ],
+          "ezType": "Gs2EzVerifyAction"
+        }
+      ],
+      "element": "VerifyAction",
+      "parent": "RateModel",
+      "standalone": {
+        "className": "Gs2BindExchangeRateModelVerifyActionLoader",
+        "ctor": [
+          "namespaceName",
+          "rateName",
+          "verifyActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "verifyActionIndex"
+        },
+        "ezType": "Gs2EzVerifyAction"
+      }
+    }
+  },
+  "service": "exchange",
+  "unhostedActions": []
+}

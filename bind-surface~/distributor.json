@@ -1,0 +1,186 @@
+{
+  "actions": {
+    "Gs2Distributor:BatchExecuteApi": {
+      "domainModel": "Namespace",
+      "ezName": "BatchExecuteApi",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Distributor:FreezeMasterData": {
+      "domainModel": "Distribute",
+      "ezName": "FreezeMasterData",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Distributor:FreezeMasterDataBySignedTimestamp": {
+      "domainModel": "Distribute",
+      "ezName": "FreezeMasterDataBySignedTimestamp",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Distributor:SetTransactionDefaultConfig": {
+      "domainModel": "Namespace",
+      "ezName": "SetDefaultConfig",
+      "loader": null,
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "DistributorModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindDistributorDistributorModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2DistributorEzDistributorModel",
+          "iterator": "DistributorModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindDistributorDistributorModelLoader",
+        "ctor": [
+          "namespaceName",
+          "distributorName"
+        ],
+        "ezType": "Gs2DistributorEzDistributorModel"
+      }
+    },
+    "StampSheetResult": {
+      "standalone": {
+        "className": "Gs2BindDistributorStampSheetResultLoader",
+        "ctor": [
+          "namespaceName",
+          "transactionId"
+        ],
+        "ezType": "Gs2DistributorEzStampSheetResult"
+      }
+    },
+    "StampSheetResult.taskRequests": {
+      "arrays": [
+        {
+          "className": "Gs2BindDistributorStampSheetResultConsumeActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "transactionId"
+          ],
+          "ezType": "Gs2EzConsumeAction"
+        }
+      ],
+      "element": "ConsumeAction",
+      "parent": "StampSheetResult",
+      "standalone": {
+        "className": "Gs2BindDistributorStampSheetResultConsumeActionLoader",
+        "ctor": [
+          "namespaceName",
+          "transactionId",
+          "consumeActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "consumeActionIndex"
+        },
+        "ezType": "Gs2EzConsumeAction"
+      }
+    },
+    "TransactionResult": {
+      "standalone": {
+        "className": "Gs2BindDistributorTransactionResultLoader",
+        "ctor": [
+          "namespaceName",
+          "transactionId"
+        ],
+        "ezType": "Gs2DistributorEzTransactionResult"
+      }
+    },
+    "TransactionResult.acquireResults": {
+      "arrays": [
+        {
+          "className": "Gs2BindDistributorTransactionResultAcquireActionResultArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "transactionId"
+          ],
+          "ezType": "Gs2DistributorEzAcquireActionResult"
+        }
+      ],
+      "element": "AcquireActionResult",
+      "parent": "TransactionResult",
+      "standalone": {
+        "className": "Gs2BindDistributorTransactionResultAcquireActionResultLoader",
+        "ctor": [
+          "namespaceName",
+          "transactionId",
+          "acquireActionResultIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionResultIndex"
+        },
+        "ezType": "Gs2DistributorEzAcquireActionResult"
+      }
+    },
+    "TransactionResult.consumeResults": {
+      "arrays": [
+        {
+          "className": "Gs2BindDistributorTransactionResultConsumeActionResultArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "transactionId"
+          ],
+          "ezType": "Gs2DistributorEzConsumeActionResult"
+        }
+      ],
+      "element": "ConsumeActionResult",
+      "parent": "TransactionResult",
+      "standalone": {
+        "className": "Gs2BindDistributorTransactionResultConsumeActionResultLoader",
+        "ctor": [
+          "namespaceName",
+          "transactionId",
+          "consumeActionResultIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "consumeActionResultIndex"
+        },
+        "ezType": "Gs2DistributorEzConsumeActionResult"
+      }
+    },
+    "TransactionResult.verifyResults": {
+      "arrays": [
+        {
+          "className": "Gs2BindDistributorTransactionResultVerifyActionResultArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "transactionId"
+          ],
+          "ezType": "Gs2DistributorEzVerifyActionResult"
+        }
+      ],
+      "element": "VerifyActionResult",
+      "parent": "TransactionResult",
+      "standalone": {
+        "className": "Gs2BindDistributorTransactionResultVerifyActionResultLoader",
+        "ctor": [
+          "namespaceName",
+          "transactionId",
+          "verifyActionResultIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "verifyActionResultIndex"
+        },
+        "ezType": "Gs2DistributorEzVerifyActionResult"
+      }
+    }
+  },
+  "service": "distributor",
+  "unhostedActions": [
+    "BatchExecuteApi",
+    "FreezeMasterData",
+    "FreezeMasterDataBySignedTimestamp",
+    "SetDefaultConfig"
+  ]
+}

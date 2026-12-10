@@ -1,0 +1,69 @@
+{
+  "name": "io.gs2.godot.bind",
+  "version": "2026.12.1",
+  "displayName": "GS2 Bind for Godot 4",
+  "description": "Auto-generated uniform loader, subscription, and action bindings over GS2 SDK for Godot.",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Game Server Services, Inc.",
+    "url": "https://gs2.io/",
+    "email": "contact@gs2.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gs2io/gs2io-gs2-bind-godot.git"
+  },
+  "dependencies": {
+    "io.gs2.godot.sdk": "2026.12.10"
+  },
+  "scripts": {
+    "prepack": "node .circleci/scripts/validate-release.mjs"
+  },
+  "files": [
+    "plugin.cfg",
+    "core/",
+    "account/",
+    "ad_reward/",
+    "buff/",
+    "chat/",
+    "datastore/",
+    "dictionary/",
+    "distributor/",
+    "enchant/",
+    "enhance/",
+    "exchange/",
+    "experience/",
+    "formation/",
+    "friend/",
+    "gateway/",
+    "grade/",
+    "guild/",
+    "idle/",
+    "inbox/",
+    "inventory/",
+    "job_queue/",
+    "limit/",
+    "login_reward/",
+    "lottery/",
+    "matchmaking/",
+    "mega_field/",
+    "mission/",
+    "money/",
+    "money2/",
+    "news/",
+    "quest/",
+    "ranking/",
+    "ranking2/",
+    "realtime/",
+    "schedule/",
+    "season_rating/",
+    "serial_key/",
+    "showcase/",
+    "skill_tree/",
+    "stamina/",
+    "state_machine/",
+    "version/",
+    "README.md",
+    "LICENSE"
+  ]
+}

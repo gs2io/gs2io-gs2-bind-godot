@@ -1,0 +1,113 @@
+{
+  "actions": {
+    "Gs2Grade:ApplyRankCap": {
+      "domainModel": "Status",
+      "ezName": "ApplyRankCap",
+      "loader": "Status",
+      "params": [],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "GradeModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindGradeGradeModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2GradeEzGradeModel",
+          "iterator": "GradeModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGradeGradeModelLoader",
+        "ctor": [
+          "namespaceName",
+          "gradeName"
+        ],
+        "ezType": "Gs2GradeEzGradeModel"
+      }
+    },
+    "GradeModel.acquireActionRates": {
+      "arrays": [
+        {
+          "className": "Gs2BindGradeGradeModelAcquireActionRateArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "gradeName"
+          ],
+          "ezType": "Gs2GradeEzAcquireActionRate"
+        }
+      ],
+      "element": "AcquireActionRate",
+      "parent": "GradeModel",
+      "standalone": {
+        "className": "Gs2BindGradeGradeModelAcquireActionRateLoader",
+        "ctor": [
+          "namespaceName",
+          "gradeName",
+          "acquireActionRateIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionRateIndex"
+        },
+        "ezType": "Gs2GradeEzAcquireActionRate"
+      }
+    },
+    "GradeModel.gradeEntries": {
+      "arrays": [
+        {
+          "className": "Gs2BindGradeGradeModelGradeEntryModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "gradeName"
+          ],
+          "ezType": "Gs2GradeEzGradeEntryModel"
+        }
+      ],
+      "element": "GradeEntryModel",
+      "parent": "GradeModel",
+      "standalone": {
+        "className": "Gs2BindGradeGradeModelGradeEntryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "gradeName",
+          "gradeEntryModelIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "gradeEntryModelIndex"
+        },
+        "ezType": "Gs2GradeEzGradeEntryModel"
+      }
+    },
+    "Status": {
+      "arrays": [
+        {
+          "className": "Gs2BindGradeStatusArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "gradeName"
+          ],
+          "ezType": "Gs2GradeEzStatus",
+          "iterator": "Statuses",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGradeStatusLoader",
+        "ctor": [
+          "namespaceName",
+          "gradeName",
+          "propertyId"
+        ],
+        "ezType": "Gs2GradeEzStatus"
+      }
+    }
+  },
+  "service": "grade",
+  "unhostedActions": []
+}

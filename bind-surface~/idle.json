@@ -1,0 +1,121 @@
+{
+  "actions": {
+    "Gs2Idle:Prediction": {
+      "domainModel": "Status",
+      "ezName": "Prediction",
+      "loader": "Status",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Idle:Receive": {
+      "domainModel": "Status",
+      "ezName": "Receive",
+      "loader": "CategoryModel",
+      "params": [],
+      "stampSheet": true,
+      "studioModel": "CategoryModel"
+    }
+  },
+  "loaders": {
+    "CategoryModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindIdleCategoryModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2IdleEzCategoryModel",
+          "iterator": "CategoryModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindIdleCategoryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "categoryName"
+        ],
+        "ezType": "Gs2IdleEzCategoryModel"
+      }
+    },
+    "CategoryModel.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindIdleCategoryModelAcquireActionListArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "categoryName"
+          ],
+          "ezType": "Gs2IdleEzAcquireActionList"
+        }
+      ],
+      "element": "AcquireActionList",
+      "parent": "CategoryModel",
+      "standalone": {
+        "className": "Gs2BindIdleCategoryModelAcquireActionListLoader",
+        "ctor": [
+          "namespaceName",
+          "categoryName",
+          "acquireActionListIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionListIndex"
+        },
+        "ezType": "Gs2IdleEzAcquireActionList"
+      }
+    },
+    "CategoryModel.acquireActions.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindIdleCategoryModelAcquireActionListAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "categoryName",
+            "acquireActionListIndex"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "CategoryModel.acquireActions",
+      "standalone": {
+        "className": "Gs2BindIdleCategoryModelAcquireActionListAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "categoryName",
+          "acquireActionListIndex",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "Status": {
+      "arrays": [
+        {
+          "className": "Gs2BindIdleStatusArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2IdleEzStatus",
+          "iterator": "Statuses",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindIdleStatusLoader",
+        "ctor": [
+          "namespaceName",
+          "categoryName"
+        ],
+        "ezType": "Gs2IdleEzStatus"
+      }
+    }
+  },
+  "service": "idle",
+  "unhostedActions": []
+}

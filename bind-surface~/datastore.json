@@ -1,0 +1,124 @@
+{
+  "actions": {
+    "Gs2Datastore:DeleteDataObject": {
+      "domainModel": "DataObject",
+      "ezName": "DeleteDataObject",
+      "loader": "DataObject",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Datastore:DoneUpload": {
+      "domainModel": "DataObject",
+      "ezName": "DoneUpload",
+      "loader": "DataObject",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Datastore:PrepareDownload": {
+      "domainModel": "User",
+      "ezName": "PrepareDownload",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Datastore:PrepareDownloadByUserIdAndDataObjectName": {
+      "domainModel": "DataObject",
+      "ezName": "PrepareDownloadByUserIdAndDataObjectName",
+      "loader": "DataObject",
+      "params": [
+        "userId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Datastore:PrepareDownloadOwnData": {
+      "domainModel": "DataObject",
+      "ezName": "PrepareDownloadOwnData",
+      "loader": "DataObject",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Datastore:PrepareReUpload": {
+      "domainModel": "DataObject",
+      "ezName": "PrepareReUpload",
+      "loader": "DataObject",
+      "params": [
+        "contentType"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Datastore:PrepareUpload": {
+      "domainModel": "User",
+      "ezName": "PrepareUpload",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Datastore:RestoreDataObject": {
+      "domainModel": "Namespace",
+      "ezName": "RestoreDataObject",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Datastore:UpdateDataObject": {
+      "domainModel": "DataObject",
+      "ezName": "UpdateDataObject",
+      "loader": "DataObject",
+      "params": [
+        "scope",
+        "allowUserIds"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "DataObject": {
+      "arrays": [
+        {
+          "className": "Gs2BindDatastoreDataObjectArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "status"
+          ],
+          "ezType": "Gs2DatastoreEzDataObject",
+          "iterator": "DataObjects",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindDatastoreDataObjectLoader",
+        "ctor": [
+          "namespaceName",
+          "dataObjectName"
+        ],
+        "ezType": "Gs2DatastoreEzDataObject"
+      }
+    },
+    "DataObjectHistory": {
+      "arrays": [
+        {
+          "className": "Gs2BindDatastoreDataObjectHistoryArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "dataObjectName"
+          ],
+          "ezType": "Gs2DatastoreEzDataObjectHistory",
+          "iterator": "DataObjectHistories",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindDatastoreDataObjectHistoryLoader",
+        "ctor": [
+          "namespaceName",
+          "dataObjectName",
+          "generation"
+        ],
+        "ezType": "Gs2DatastoreEzDataObjectHistory"
+      }
+    }
+  },
+  "service": "datastore",
+  "unhostedActions": [
+    "PrepareDownload",
+    "PrepareUpload",
+    "RestoreDataObject"
+  ]
+}

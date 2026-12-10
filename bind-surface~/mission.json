@@ -1,0 +1,307 @@
+{
+  "actions": {
+    "Gs2Mission:BatchComplete": {
+      "domainModel": "Complete",
+      "ezName": "BatchReceiveRewards",
+      "loader": "MissionGroupModel",
+      "params": [
+        "missionTaskNames",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "MissionGroupModel"
+    },
+    "Gs2Mission:Complete": {
+      "domainModel": "Complete",
+      "ezName": "ReceiveRewards",
+      "loader": "MissionTaskModel",
+      "params": [
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "MissionTaskModel"
+    },
+    "Gs2Mission:DecreaseCounter": {
+      "domainModel": "Counter",
+      "ezName": "DecreaseCounter",
+      "loader": "Counter",
+      "params": [
+        "value"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Mission:DeleteCounter": {
+      "domainModel": "Counter",
+      "ezName": "DeleteCounter",
+      "loader": "Counter",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Mission:EvaluateComplete": {
+      "domainModel": "Complete",
+      "ezName": "EvaluateComplete",
+      "loader": "Complete",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Mission:ResetCounter": {
+      "domainModel": "Counter",
+      "ezName": "ResetCounter",
+      "loader": "Counter",
+      "params": [
+        "scopes"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Complete": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionCompleteArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2MissionEzComplete",
+          "iterator": "Completes",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMissionCompleteLoader",
+        "ctor": [
+          "namespaceName",
+          "missionGroupName"
+        ],
+        "ezType": "Gs2MissionEzComplete"
+      }
+    },
+    "Counter": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionCounterArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2MissionEzCounter",
+          "iterator": "Counters",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMissionCounterLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName"
+        ],
+        "ezType": "Gs2MissionEzCounter"
+      }
+    },
+    "Counter.values": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionCounterScopedValueArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "counterName"
+          ],
+          "ezType": "Gs2MissionEzScopedValue"
+        }
+      ],
+      "element": "ScopedValue",
+      "parent": "Counter",
+      "standalone": {
+        "className": "Gs2BindMissionCounterScopedValueLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName",
+          "scopedValueIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "scopedValueIndex"
+        },
+        "ezType": "Gs2MissionEzScopedValue"
+      }
+    },
+    "CounterModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionCounterModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2MissionEzCounterModel",
+          "iterator": "CounterModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMissionCounterModelLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName"
+        ],
+        "ezType": "Gs2MissionEzCounterModel"
+      }
+    },
+    "CounterModel.scopes": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionCounterModelCounterScopeModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "counterName"
+          ],
+          "ezType": "Gs2MissionEzCounterScopeModel"
+        }
+      ],
+      "element": "CounterScopeModel",
+      "parent": "CounterModel",
+      "standalone": {
+        "className": "Gs2BindMissionCounterModelCounterScopeModelLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName",
+          "counterScopeModelIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "counterScopeModelIndex"
+        },
+        "ezType": "Gs2MissionEzCounterScopeModel"
+      }
+    },
+    "MissionGroupModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionMissionGroupModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2MissionEzMissionGroupModel",
+          "iterator": "MissionGroupModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMissionMissionGroupModelLoader",
+        "ctor": [
+          "namespaceName",
+          "missionGroupName"
+        ],
+        "ezType": "Gs2MissionEzMissionGroupModel"
+      }
+    },
+    "MissionGroupModel.tasks": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionMissionGroupModelMissionTaskModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "missionGroupName"
+          ],
+          "ezType": "Gs2MissionEzMissionTaskModel"
+        }
+      ],
+      "element": "MissionTaskModel",
+      "parent": "MissionGroupModel",
+      "standalone": {
+        "className": "Gs2BindMissionMissionGroupModelMissionTaskModelLoader",
+        "ctor": [
+          "namespaceName",
+          "missionGroupName",
+          "missionTaskModelIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "missionTaskModelIndex"
+        },
+        "ezType": "Gs2MissionEzMissionTaskModel"
+      }
+    },
+    "MissionTaskModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionMissionTaskModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "missionGroupName"
+          ],
+          "ezType": "Gs2MissionEzMissionTaskModel",
+          "iterator": "MissionTaskModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMissionMissionTaskModelLoader",
+        "ctor": [
+          "namespaceName",
+          "missionGroupName",
+          "missionTaskName"
+        ],
+        "ezType": "Gs2MissionEzMissionTaskModel"
+      }
+    },
+    "MissionTaskModel.completeAcquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionMissionTaskModelAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "missionGroupName",
+            "missionTaskName"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "MissionTaskModel",
+      "standalone": {
+        "className": "Gs2BindMissionMissionTaskModelAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "missionGroupName",
+          "missionTaskName",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "MissionTaskModel.verifyCompleteConsumeActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindMissionMissionTaskModelVerifyActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "missionGroupName",
+            "missionTaskName"
+          ],
+          "ezType": "Gs2EzVerifyAction"
+        }
+      ],
+      "element": "VerifyAction",
+      "parent": "MissionTaskModel",
+      "standalone": {
+        "className": "Gs2BindMissionMissionTaskModelVerifyActionLoader",
+        "ctor": [
+          "namespaceName",
+          "missionGroupName",
+          "missionTaskName",
+          "verifyActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "verifyActionIndex"
+        },
+        "ezType": "Gs2EzVerifyAction"
+      }
+    }
+  },
+  "service": "mission",
+  "unhostedActions": []
+}

@@ -1,0 +1,181 @@
+{
+  "actions": {
+    "Gs2LoginReward:MissedReceive": {
+      "domainModel": "Bonus",
+      "ezName": "MissedReceive",
+      "loader": "ReceiveStatus",
+      "params": [
+        "stepNumber",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "ReceiveStatus"
+    },
+    "Gs2LoginReward:Receive": {
+      "domainModel": "Bonus",
+      "ezName": "Receive",
+      "loader": "ReceiveStatus",
+      "params": [
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "ReceiveStatus"
+    }
+  },
+  "loaders": {
+    "BonusModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindLoginRewardBonusModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2LoginRewardEzBonusModel",
+          "iterator": "BonusModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindLoginRewardBonusModelLoader",
+        "ctor": [
+          "namespaceName",
+          "bonusModelName"
+        ],
+        "ezType": "Gs2LoginRewardEzBonusModel"
+      }
+    },
+    "BonusModel.missedReceiveReliefConsumeActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindLoginRewardBonusModelConsumeActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "bonusModelName"
+          ],
+          "ezType": "Gs2EzConsumeAction"
+        }
+      ],
+      "element": "ConsumeAction",
+      "parent": "BonusModel",
+      "standalone": {
+        "className": "Gs2BindLoginRewardBonusModelConsumeActionLoader",
+        "ctor": [
+          "namespaceName",
+          "bonusModelName",
+          "consumeActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "consumeActionIndex"
+        },
+        "ezType": "Gs2EzConsumeAction"
+      }
+    },
+    "BonusModel.missedReceiveReliefVerifyActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindLoginRewardBonusModelVerifyActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "bonusModelName"
+          ],
+          "ezType": "Gs2EzVerifyAction"
+        }
+      ],
+      "element": "VerifyAction",
+      "parent": "BonusModel",
+      "standalone": {
+        "className": "Gs2BindLoginRewardBonusModelVerifyActionLoader",
+        "ctor": [
+          "namespaceName",
+          "bonusModelName",
+          "verifyActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "verifyActionIndex"
+        },
+        "ezType": "Gs2EzVerifyAction"
+      }
+    },
+    "BonusModel.rewards": {
+      "arrays": [
+        {
+          "className": "Gs2BindLoginRewardBonusModelRewardArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "bonusModelName"
+          ],
+          "ezType": "Gs2LoginRewardEzReward"
+        }
+      ],
+      "element": "Reward",
+      "parent": "BonusModel",
+      "standalone": {
+        "className": "Gs2BindLoginRewardBonusModelRewardLoader",
+        "ctor": [
+          "namespaceName",
+          "bonusModelName",
+          "rewardIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "rewardIndex"
+        },
+        "ezType": "Gs2LoginRewardEzReward"
+      }
+    },
+    "BonusModel.rewards.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindLoginRewardBonusModelRewardAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "bonusModelName",
+            "rewardIndex"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "BonusModel.rewards",
+      "standalone": {
+        "className": "Gs2BindLoginRewardBonusModelRewardAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "bonusModelName",
+          "rewardIndex",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "ReceiveStatus": {
+      "arrays": [
+        {
+          "className": "Gs2BindLoginRewardReceiveStatusArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2LoginRewardEzReceiveStatus",
+          "iterator": "ReceiveStatuses",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindLoginRewardReceiveStatusLoader",
+        "ctor": [
+          "namespaceName",
+          "bonusModelName"
+        ],
+        "ezType": "Gs2LoginRewardEzReceiveStatus"
+      }
+    }
+  },
+  "service": "loginReward",
+  "unhostedActions": []
+}

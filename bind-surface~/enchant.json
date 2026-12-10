@@ -1,0 +1,246 @@
+{
+  "actions": {
+    "Gs2Enchant:VerifyRarityParameterStatus": {
+      "domainModel": "RarityParameterStatus",
+      "ezName": "VerifyRarityParameterStatus",
+      "loader": "RarityParameterStatus",
+      "params": [
+        "verifyType",
+        "parameterValueName",
+        "parameterCount"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "BalanceParameterModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnchantBalanceParameterModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2EnchantEzBalanceParameterModel",
+          "iterator": "BalanceParameterModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindEnchantBalanceParameterModelLoader",
+        "ctor": [
+          "namespaceName",
+          "parameterName"
+        ],
+        "ezType": "Gs2EnchantEzBalanceParameterModel"
+      }
+    },
+    "BalanceParameterModel.parameters": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnchantBalanceParameterModelBalanceParameterValueModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "parameterName"
+          ],
+          "ezType": "Gs2EnchantEzBalanceParameterValueModel"
+        }
+      ],
+      "element": "BalanceParameterValueModel",
+      "parent": "BalanceParameterModel",
+      "standalone": {
+        "className": "Gs2BindEnchantBalanceParameterModelBalanceParameterValueModelLoader",
+        "ctor": [
+          "namespaceName",
+          "parameterName",
+          "balanceParameterValueModelName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "balanceParameterValueModelName"
+        },
+        "ezType": "Gs2EnchantEzBalanceParameterValueModel"
+      }
+    },
+    "BalanceParameterStatus": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnchantBalanceParameterStatusArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "parameterName"
+          ],
+          "ezType": "Gs2EnchantEzBalanceParameterStatus",
+          "iterator": "BalanceParameterStatuses",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindEnchantBalanceParameterStatusLoader",
+        "ctor": [
+          "namespaceName",
+          "parameterName",
+          "propertyId"
+        ],
+        "ezType": "Gs2EnchantEzBalanceParameterStatus"
+      }
+    },
+    "BalanceParameterStatus.parameterValues": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnchantBalanceParameterStatusBalanceParameterValueArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "parameterName",
+            "propertyId"
+          ],
+          "ezType": "Gs2EnchantEzBalanceParameterValue"
+        }
+      ],
+      "element": "BalanceParameterValue",
+      "parent": "BalanceParameterStatus",
+      "standalone": {
+        "className": "Gs2BindEnchantBalanceParameterStatusBalanceParameterValueLoader",
+        "ctor": [
+          "namespaceName",
+          "parameterName",
+          "propertyId",
+          "balanceParameterValueName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "balanceParameterValueName"
+        },
+        "ezType": "Gs2EnchantEzBalanceParameterValue"
+      }
+    },
+    "RarityParameterModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnchantRarityParameterModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2EnchantEzRarityParameterModel",
+          "iterator": "RarityParameterModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindEnchantRarityParameterModelLoader",
+        "ctor": [
+          "namespaceName",
+          "parameterName"
+        ],
+        "ezType": "Gs2EnchantEzRarityParameterModel"
+      }
+    },
+    "RarityParameterModel.parameterCounts": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnchantRarityParameterModelRarityParameterCountModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "parameterName"
+          ],
+          "ezType": "Gs2EnchantEzRarityParameterCountModel"
+        }
+      ],
+      "element": "RarityParameterCountModel",
+      "parent": "RarityParameterModel",
+      "standalone": {
+        "className": "Gs2BindEnchantRarityParameterModelRarityParameterCountModelLoader",
+        "ctor": [
+          "namespaceName",
+          "parameterName",
+          "rarityParameterCountModelCount"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "rarityParameterCountModelCount"
+        },
+        "ezType": "Gs2EnchantEzRarityParameterCountModel"
+      }
+    },
+    "RarityParameterModel.parameters": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnchantRarityParameterModelRarityParameterValueModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "parameterName"
+          ],
+          "ezType": "Gs2EnchantEzRarityParameterValueModel"
+        }
+      ],
+      "element": "RarityParameterValueModel",
+      "parent": "RarityParameterModel",
+      "standalone": {
+        "className": "Gs2BindEnchantRarityParameterModelRarityParameterValueModelLoader",
+        "ctor": [
+          "namespaceName",
+          "parameterName",
+          "rarityParameterValueModelName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "rarityParameterValueModelName"
+        },
+        "ezType": "Gs2EnchantEzRarityParameterValueModel"
+      }
+    },
+    "RarityParameterStatus": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnchantRarityParameterStatusArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "parameterName"
+          ],
+          "ezType": "Gs2EnchantEzRarityParameterStatus",
+          "iterator": "RarityParameterStatuses",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindEnchantRarityParameterStatusLoader",
+        "ctor": [
+          "namespaceName",
+          "parameterName",
+          "propertyId"
+        ],
+        "ezType": "Gs2EnchantEzRarityParameterStatus"
+      }
+    },
+    "RarityParameterStatus.parameterValues": {
+      "arrays": [
+        {
+          "className": "Gs2BindEnchantRarityParameterStatusRarityParameterValueArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "parameterName",
+            "propertyId"
+          ],
+          "ezType": "Gs2EnchantEzRarityParameterValue"
+        }
+      ],
+      "element": "RarityParameterValue",
+      "parent": "RarityParameterStatus",
+      "standalone": {
+        "className": "Gs2BindEnchantRarityParameterStatusRarityParameterValueLoader",
+        "ctor": [
+          "namespaceName",
+          "parameterName",
+          "propertyId",
+          "rarityParameterValueName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "rarityParameterValueName"
+        },
+        "ezType": "Gs2EnchantEzRarityParameterValue"
+      }
+    }
+  },
+  "service": "enchant",
+  "unhostedActions": []
+}

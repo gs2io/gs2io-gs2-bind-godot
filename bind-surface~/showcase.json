@@ -1,0 +1,400 @@
+{
+  "actions": {
+    "Gs2Showcase:Buy": {
+      "domainModel": "DisplayItem",
+      "ezName": "Buy",
+      "fakeReceiptVariant": {
+        "methodName": "buy_with_fake_receipt"
+      },
+      "loader": "DisplayItem",
+      "params": [
+        "quantity",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "DisplayItem"
+    },
+    "Gs2Showcase:RandomShowcaseBuy": {
+      "domainModel": "RandomDisplayItem",
+      "ezName": "RandomShowcaseBuy",
+      "loader": "RandomDisplayItem",
+      "params": [
+        "quantity",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "RandomDisplayItem"
+    }
+  },
+  "loaders": {
+    "DisplayItem": {
+      "standalone": {
+        "className": "Gs2BindShowcaseDisplayItemLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemId"
+        ],
+        "ezType": "Gs2ShowcaseEzDisplayItem"
+      }
+    },
+    "DisplayItem.salesItem.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseDisplayItemSalesItemAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemId"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "DisplayItem.salesItem",
+      "standalone": {
+        "className": "Gs2BindShowcaseDisplayItemSalesItemAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemId",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "DisplayItem.salesItem.consumeActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseDisplayItemSalesItemConsumeActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemId"
+          ],
+          "ezType": "Gs2EzConsumeAction"
+        }
+      ],
+      "element": "ConsumeAction",
+      "parent": "DisplayItem.salesItem",
+      "standalone": {
+        "className": "Gs2BindShowcaseDisplayItemSalesItemConsumeActionLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemId",
+          "consumeActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "consumeActionIndex"
+        },
+        "ezType": "Gs2EzConsumeAction"
+      }
+    },
+    "DisplayItem.salesItem.verifyActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseDisplayItemSalesItemVerifyActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemId"
+          ],
+          "ezType": "Gs2EzVerifyAction"
+        }
+      ],
+      "element": "VerifyAction",
+      "parent": "DisplayItem.salesItem",
+      "standalone": {
+        "className": "Gs2BindShowcaseDisplayItemSalesItemVerifyActionLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemId",
+          "verifyActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "verifyActionIndex"
+        },
+        "ezType": "Gs2EzVerifyAction"
+      }
+    },
+    "DisplayItem.salesItemGroup.salesItems": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseDisplayItemSalesItemGroupSalesItemArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemId"
+          ],
+          "ezType": "Gs2ShowcaseEzSalesItem"
+        }
+      ],
+      "element": "SalesItem",
+      "parent": "DisplayItem.salesItemGroup",
+      "standalone": {
+        "className": "Gs2BindShowcaseDisplayItemSalesItemGroupSalesItemLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemId",
+          "salesItemIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "salesItemIndex"
+        },
+        "ezType": "Gs2ShowcaseEzSalesItem"
+      }
+    },
+    "DisplayItem.salesItemGroup.salesItems.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseDisplayItemSalesItemGroupSalesItemAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemId",
+            "salesItemIndex"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "DisplayItem.salesItemGroup.salesItems",
+      "standalone": {
+        "className": "Gs2BindShowcaseDisplayItemSalesItemGroupSalesItemAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemId",
+          "salesItemIndex",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "DisplayItem.salesItemGroup.salesItems.consumeActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseDisplayItemSalesItemGroupSalesItemConsumeActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemId",
+            "salesItemIndex"
+          ],
+          "ezType": "Gs2EzConsumeAction"
+        }
+      ],
+      "element": "ConsumeAction",
+      "parent": "DisplayItem.salesItemGroup.salesItems",
+      "standalone": {
+        "className": "Gs2BindShowcaseDisplayItemSalesItemGroupSalesItemConsumeActionLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemId",
+          "salesItemIndex",
+          "consumeActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "consumeActionIndex"
+        },
+        "ezType": "Gs2EzConsumeAction"
+      }
+    },
+    "DisplayItem.salesItemGroup.salesItems.verifyActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseDisplayItemSalesItemGroupSalesItemVerifyActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemId",
+            "salesItemIndex"
+          ],
+          "ezType": "Gs2EzVerifyAction"
+        }
+      ],
+      "element": "VerifyAction",
+      "parent": "DisplayItem.salesItemGroup.salesItems",
+      "standalone": {
+        "className": "Gs2BindShowcaseDisplayItemSalesItemGroupSalesItemVerifyActionLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemId",
+          "salesItemIndex",
+          "verifyActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "verifyActionIndex"
+        },
+        "ezType": "Gs2EzVerifyAction"
+      }
+    },
+    "RandomDisplayItem": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseRandomDisplayItemArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName"
+          ],
+          "ezType": "Gs2ShowcaseEzRandomDisplayItem",
+          "iterator": "RandomDisplayItems",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindShowcaseRandomDisplayItemLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemName"
+        ],
+        "ezType": "Gs2ShowcaseEzRandomDisplayItem"
+      }
+    },
+    "RandomDisplayItem.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseRandomDisplayItemAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemName"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "RandomDisplayItem",
+      "standalone": {
+        "className": "Gs2BindShowcaseRandomDisplayItemAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemName",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "RandomDisplayItem.consumeActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseRandomDisplayItemConsumeActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemName"
+          ],
+          "ezType": "Gs2EzConsumeAction"
+        }
+      ],
+      "element": "ConsumeAction",
+      "parent": "RandomDisplayItem",
+      "standalone": {
+        "className": "Gs2BindShowcaseRandomDisplayItemConsumeActionLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemName",
+          "consumeActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "consumeActionIndex"
+        },
+        "ezType": "Gs2EzConsumeAction"
+      }
+    },
+    "RandomDisplayItem.verifyActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseRandomDisplayItemVerifyActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName",
+            "displayItemName"
+          ],
+          "ezType": "Gs2EzVerifyAction"
+        }
+      ],
+      "element": "VerifyAction",
+      "parent": "RandomDisplayItem",
+      "standalone": {
+        "className": "Gs2BindShowcaseRandomDisplayItemVerifyActionLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemName",
+          "verifyActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "verifyActionIndex"
+        },
+        "ezType": "Gs2EzVerifyAction"
+      }
+    },
+    "Showcase": {
+      "standalone": {
+        "className": "Gs2BindShowcaseShowcaseLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName"
+        ],
+        "ezType": "Gs2ShowcaseEzShowcase"
+      }
+    },
+    "Showcase.displayItems": {
+      "arrays": [
+        {
+          "className": "Gs2BindShowcaseShowcaseDisplayItemArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "showcaseName"
+          ],
+          "ezType": "Gs2ShowcaseEzDisplayItem"
+        }
+      ],
+      "element": "DisplayItem",
+      "parent": "Showcase",
+      "standalone": {
+        "className": "Gs2BindShowcaseShowcaseDisplayItemLoader",
+        "ctor": [
+          "namespaceName",
+          "showcaseName",
+          "displayItemIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "displayItemIndex"
+        },
+        "ezType": "Gs2ShowcaseEzDisplayItem"
+      }
+    }
+  },
+  "service": "showcase",
+  "unhostedActions": []
+}

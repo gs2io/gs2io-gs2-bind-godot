@@ -1,0 +1,127 @@
+{
+  "actions": {
+    "Gs2Lottery:ResetBox": {
+      "domainModel": "BoxItems",
+      "ezName": "ResetBox",
+      "loader": "BoxItems",
+      "params": [],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "BoxItems": {
+      "arrays": [
+        {
+          "className": "Gs2BindLotteryBoxItemsArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2LotteryEzBoxItems",
+          "iterator": "Boxes",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindLotteryBoxItemsLoader",
+        "ctor": [
+          "namespaceName",
+          "prizeTableName"
+        ],
+        "ezType": "Gs2LotteryEzBoxItems"
+      }
+    },
+    "BoxItems.items": {
+      "arrays": [
+        {
+          "className": "Gs2BindLotteryBoxItemsBoxItemArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "prizeTableName"
+          ],
+          "ezType": "Gs2LotteryEzBoxItem"
+        }
+      ],
+      "element": "BoxItem",
+      "parent": "BoxItems",
+      "standalone": {
+        "className": "Gs2BindLotteryBoxItemsBoxItemLoader",
+        "ctor": [
+          "namespaceName",
+          "prizeTableName",
+          "boxItemIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "boxItemIndex"
+        },
+        "ezType": "Gs2LotteryEzBoxItem"
+      }
+    },
+    "BoxItems.items.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindLotteryBoxItemsBoxItemAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "prizeTableName",
+            "boxItemIndex"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "BoxItems.items",
+      "standalone": {
+        "className": "Gs2BindLotteryBoxItemsBoxItemAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "prizeTableName",
+          "boxItemIndex",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "LotteryModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindLotteryLotteryModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2LotteryEzLotteryModel",
+          "iterator": "LotteryModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindLotteryLotteryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "lotteryName"
+        ],
+        "ezType": "Gs2LotteryEzLotteryModel"
+      }
+    },
+    "Probability": {
+      "arrays": [
+        {
+          "className": "Gs2BindLotteryProbabilityArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "lotteryName"
+          ],
+          "ezType": "Gs2LotteryEzProbability",
+          "iterator": "Probabilities",
+          "limit": true
+        }
+      ]
+    }
+  },
+  "service": "lottery",
+  "unhostedActions": []
+}

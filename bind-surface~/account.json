@@ -1,0 +1,175 @@
+{
+  "actions": {
+    "Gs2Account:Authentication": {
+      "domainModel": "Account",
+      "ezName": "Authentication",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:CancelDeletion": {
+      "domainModel": "Account",
+      "ezName": "CancelDeletion",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:CreateAccount": {
+      "domainModel": "Namespace",
+      "ezName": "Create",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:CreatePlatformId": {
+      "domainModel": "PlatformId",
+      "ezName": "AddPlatformIdSetting",
+      "loader": "PlatformId",
+      "params": [
+        "userIdentifier"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Account:CreateTakeOver": {
+      "domainModel": "TakeOver",
+      "ezName": "AddTakeOverSetting",
+      "loader": "TakeOver",
+      "params": [
+        "userIdentifier",
+        "password"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Account:CreateTakeOverOpenIdConnect": {
+      "domainModel": "TakeOver",
+      "ezName": "AddTakeOverSettingOpenIdConnect",
+      "loader": "TakeOver",
+      "params": [
+        "idToken"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Account:DeletePlatformId": {
+      "domainModel": "PlatformId",
+      "ezName": "DeletePlatformIdSetting",
+      "loader": "PlatformId",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Account:DeleteTakeOver": {
+      "domainModel": "Account",
+      "ezName": "DeleteTakeOverSetting",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:DoTakeOver": {
+      "domainModel": "Namespace",
+      "ezName": "DoTakeOver",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:DoTakeOverOpenIdConnect": {
+      "domainModel": "Namespace",
+      "ezName": "DoTakeOverOpenIdConnect",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:FindPlatformId": {
+      "domainModel": "PlatformId",
+      "ezName": "FindPlatformUser",
+      "loader": "PlatformId",
+      "params": [
+        "userIdentifier"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Account:IssueTakeOverCode": {
+      "domainModel": "Account",
+      "ezName": "IssueTakeOverCode",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:PreviewTakeOver": {
+      "domainModel": "Namespace",
+      "ezName": "PreviewTakeOver",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:PreviewTakeOverOpenIdConnect": {
+      "domainModel": "Namespace",
+      "ezName": "PreviewTakeOverOpenIdConnect",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:RequestDeletion": {
+      "domainModel": "Account",
+      "ezName": "RequestDeletion",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:UpdateTakeOver": {
+      "domainModel": "TakeOver",
+      "ezName": "UpdateTakeOverSetting",
+      "loader": "TakeOver",
+      "params": [
+        "oldPassword",
+        "password"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "PlatformId": {
+      "arrays": [
+        {
+          "className": "Gs2BindAccountPlatformIdArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2AccountEzPlatformId",
+          "iterator": "PlatformIds",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindAccountPlatformIdLoader",
+        "ctor": [
+          "namespaceName",
+          "type"
+        ],
+        "ezType": "Gs2AccountEzPlatformId"
+      }
+    },
+    "TakeOver": {
+      "arrays": [
+        {
+          "className": "Gs2BindAccountTakeOverArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2AccountEzTakeOver",
+          "iterator": "TakeOvers",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindAccountTakeOverLoader",
+        "ctor": [
+          "namespaceName",
+          "type"
+        ],
+        "ezType": "Gs2AccountEzTakeOver"
+      }
+    }
+  },
+  "service": "account",
+  "unhostedActions": [
+    "Authentication",
+    "CancelDeletion",
+    "Create",
+    "DeleteTakeOverSetting",
+    "DoTakeOver",
+    "DoTakeOverOpenIdConnect",
+    "IssueTakeOverCode",
+    "PreviewTakeOver",
+    "PreviewTakeOverOpenIdConnect",
+    "RequestDeletion"
+  ]
+}

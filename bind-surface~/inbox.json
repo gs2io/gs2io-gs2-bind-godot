@@ -1,0 +1,88 @@
+{
+  "actions": {
+    "Gs2Inbox:BatchReadMessages": {
+      "domainModel": "User",
+      "ezName": "BatchRead",
+      "loader": null,
+      "stampSheet": true,
+      "studioModel": "Namespace"
+    },
+    "Gs2Inbox:DeleteMessage": {
+      "domainModel": "Message",
+      "ezName": "Delete",
+      "loader": "Message",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Inbox:ReadMessage": {
+      "domainModel": "Message",
+      "ezName": "Read",
+      "loader": "Message",
+      "params": [],
+      "stampSheet": true,
+      "studioModel": "Namespace"
+    },
+    "Gs2Inbox:ReceiveGlobalMessage": {
+      "domainModel": "User",
+      "ezName": "ReceiveGlobalMessage",
+      "loader": null,
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Message": {
+      "arrays": [
+        {
+          "className": "Gs2BindInboxMessageArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "isRead"
+          ],
+          "ezType": "Gs2InboxEzMessage",
+          "iterator": "Messages",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindInboxMessageLoader",
+        "ctor": [
+          "namespaceName",
+          "messageName"
+        ],
+        "ezType": "Gs2InboxEzMessage"
+      }
+    },
+    "Message.readAcquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindInboxMessageAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "messageName"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "Message",
+      "standalone": {
+        "className": "Gs2BindInboxMessageAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "messageName",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    }
+  },
+  "service": "inbox",
+  "unhostedActions": [
+    "BatchRead",
+    "ReceiveGlobalMessage"
+  ]
+}

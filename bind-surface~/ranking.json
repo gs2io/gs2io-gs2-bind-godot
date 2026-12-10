@@ -1,0 +1,154 @@
+{
+  "actions": {
+    "Gs2Ranking:PutScore": {
+      "domainModel": "RankingCategory",
+      "ezName": "PutScore",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Ranking:Subscribe": {
+      "domainModel": "RankingCategory",
+      "ezName": "Subscribe",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Ranking:Unsubscribe": {
+      "domainModel": "SubscribeUser",
+      "ezName": "Unsubscribe",
+      "loader": "SubscribeUser",
+      "params": [],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "CategoryModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindRankingCategoryModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2RankingEzCategoryModel",
+          "iterator": "CategoryModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindRankingCategoryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "categoryName"
+        ],
+        "ezType": "Gs2RankingEzCategoryModel"
+      }
+    },
+    "CategoryModel.globalRankingSetting.additionalScopes": {
+      "arrays": [
+        {
+          "className": "Gs2BindRankingCategoryModelGlobalRankingSettingScopeArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "categoryName"
+          ],
+          "ezType": "Gs2RankingEzScope"
+        }
+      ],
+      "element": "Scope",
+      "parent": "CategoryModel.globalRankingSetting",
+      "standalone": {
+        "className": "Gs2BindRankingCategoryModelGlobalRankingSettingScopeLoader",
+        "ctor": [
+          "namespaceName",
+          "categoryName",
+          "scopeName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "scopeName"
+        },
+        "ezType": "Gs2RankingEzScope"
+      }
+    },
+    "Ranking": {
+      "arrays": [
+        {
+          "className": "Gs2BindRankingRankingArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "categoryName",
+            "additionalScopeName"
+          ],
+          "ezType": "Gs2RankingEzRanking",
+          "iterator": "Rankings",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindRankingRankingLoader",
+        "ctor": [
+          "namespaceName",
+          "categoryName",
+          "additionalScopeName",
+          "scorerUserId",
+          "index"
+        ],
+        "ezType": "Gs2RankingEzRanking"
+      }
+    },
+    "Score": {
+      "arrays": [
+        {
+          "className": "Gs2BindRankingScoreArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "categoryName",
+            "scorerUserId"
+          ],
+          "ezType": "Gs2RankingEzScore",
+          "iterator": "Scores",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindRankingScoreLoader",
+        "ctor": [
+          "namespaceName",
+          "categoryName",
+          "scorerUserId",
+          "uniqueId"
+        ],
+        "ezType": "Gs2RankingEzScore"
+      }
+    },
+    "SubscribeUser": {
+      "arrays": [
+        {
+          "className": "Gs2BindRankingSubscribeUserArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "categoryName",
+            "additionalScopeName"
+          ],
+          "ezType": "Gs2RankingEzSubscribeUser",
+          "iterator": "SubscribeUsers",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindRankingSubscribeUserLoader",
+        "ctor": [
+          "namespaceName",
+          "categoryName",
+          "targetUserId",
+          "additionalScopeName"
+        ],
+        "ezType": "Gs2RankingEzSubscribeUser"
+      }
+    }
+  },
+  "service": "ranking",
+  "unhostedActions": [
+    "PutScore",
+    "Subscribe"
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "actions": {
+    "Gs2Quest:DeleteProgress": {
+      "domainModel": "Progress",
+      "ezName": "DeleteProgress",
+      "loader": "Progress",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Quest:End": {
+      "domainModel": "Progress",
+      "ezName": "End",
+      "loader": "Progress",
+      "params": [
+        "isComplete",
+        "rewards",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "Progress"
+    },
+    "Gs2Quest:Start": {
+      "domainModel": "User",
+      "ezName": "Start",
+      "loader": "QuestModel",
+      "params": [
+        "force",
+        "config"
+      ],
+      "stampSheet": true,
+      "studioModel": "QuestModel"
+    }
+  },
+  "loaders": {
+    "CompletedQuestList": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestCompletedQuestListArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2QuestEzCompletedQuestList",
+          "iterator": "CompletedQuestLists",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindQuestCompletedQuestListLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName"
+        ],
+        "ezType": "Gs2QuestEzCompletedQuestList"
+      }
+    },
+    "Progress": {
+      "standalone": {
+        "className": "Gs2BindQuestProgressLoader",
+        "ctor": [
+          "namespaceName"
+        ],
+        "ezType": "Gs2QuestEzProgress"
+      }
+    },
+    "Progress.failedRewards": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestProgressFailedRewardArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2QuestEzReward"
+        }
+      ],
+      "element": "FailedReward",
+      "parent": "Progress",
+      "standalone": {
+        "className": "Gs2BindQuestProgressFailedRewardLoader",
+        "ctor": [
+          "namespaceName",
+          "failedRewardIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "failedRewardIndex"
+        },
+        "ezType": "Gs2QuestEzReward"
+      }
+    },
+    "Progress.rewards": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestProgressRewardArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2QuestEzReward"
+        }
+      ],
+      "element": "Reward",
+      "parent": "Progress",
+      "standalone": {
+        "className": "Gs2BindQuestProgressRewardLoader",
+        "ctor": [
+          "namespaceName",
+          "rewardIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "rewardIndex"
+        },
+        "ezType": "Gs2QuestEzReward"
+      }
+    },
+    "QuestGroupModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestQuestGroupModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2QuestEzQuestGroupModel",
+          "iterator": "QuestGroupModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindQuestQuestGroupModelLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName"
+        ],
+        "ezType": "Gs2QuestEzQuestGroupModel"
+      }
+    },
+    "QuestGroupModel.quests": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestQuestGroupModelQuestModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "questGroupName"
+          ],
+          "ezType": "Gs2QuestEzQuestModel"
+        }
+      ],
+      "element": "QuestModel",
+      "parent": "QuestGroupModel",
+      "standalone": {
+        "className": "Gs2BindQuestQuestGroupModelQuestModelLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName",
+          "questModelIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "questModelIndex"
+        },
+        "ezType": "Gs2QuestEzQuestModel"
+      }
+    },
+    "QuestModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestQuestModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "questGroupName"
+          ],
+          "ezType": "Gs2QuestEzQuestModel",
+          "iterator": "QuestModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindQuestQuestModelLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName",
+          "questName"
+        ],
+        "ezType": "Gs2QuestEzQuestModel"
+      }
+    },
+    "QuestModel.consumeActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestQuestModelConsumeActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "questGroupName",
+            "questName"
+          ],
+          "ezType": "Gs2EzConsumeAction"
+        }
+      ],
+      "element": "ConsumeAction",
+      "parent": "QuestModel",
+      "standalone": {
+        "className": "Gs2BindQuestQuestModelConsumeActionLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName",
+          "questName",
+          "consumeActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "consumeActionIndex"
+        },
+        "ezType": "Gs2EzConsumeAction"
+      }
+    },
+    "QuestModel.contents": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestQuestModelContentsArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "questGroupName",
+            "questName"
+          ],
+          "ezType": "Gs2QuestEzContents"
+        }
+      ],
+      "element": "Contents",
+      "parent": "QuestModel",
+      "standalone": {
+        "className": "Gs2BindQuestQuestModelContentsLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName",
+          "questName",
+          "contentsIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "contentsIndex"
+        },
+        "ezType": "Gs2QuestEzContents"
+      }
+    },
+    "QuestModel.contents.completeAcquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestQuestModelContentsAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "questGroupName",
+            "questName",
+            "contentsIndex"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "QuestModel.contents",
+      "standalone": {
+        "className": "Gs2BindQuestQuestModelContentsAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName",
+          "questName",
+          "contentsIndex",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "QuestModel.failedAcquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestQuestModelFailedAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "questGroupName",
+            "questName"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "FailedAcquireAction",
+      "parent": "QuestModel",
+      "standalone": {
+        "className": "Gs2BindQuestQuestModelFailedAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName",
+          "questName",
+          "failedAcquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "failedAcquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "QuestModel.firstCompleteAcquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestQuestModelFirstCompleteAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "questGroupName",
+            "questName"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "FirstCompleteAcquireAction",
+      "parent": "QuestModel",
+      "standalone": {
+        "className": "Gs2BindQuestQuestModelFirstCompleteAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName",
+          "questName",
+          "firstCompleteAcquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "firstCompleteAcquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "QuestModel.verifyActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindQuestQuestModelVerifyActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "questGroupName",
+            "questName"
+          ],
+          "ezType": "Gs2EzVerifyAction"
+        }
+      ],
+      "element": "VerifyAction",
+      "parent": "QuestModel",
+      "standalone": {
+        "className": "Gs2BindQuestQuestModelVerifyActionLoader",
+        "ctor": [
+          "namespaceName",
+          "questGroupName",
+          "questName",
+          "verifyActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "verifyActionIndex"
+        },
+        "ezType": "Gs2EzVerifyAction"
+      }
+    }
+  },
+  "service": "quest",
+  "unhostedActions": []
+}

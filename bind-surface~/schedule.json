@@ -1,0 +1,49 @@
+{
+  "actions": {},
+  "loaders": {
+    "Event": {
+      "arrays": [
+        {
+          "className": "Gs2BindScheduleEventArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2ScheduleEzEvent",
+          "iterator": "Events",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindScheduleEventLoader",
+        "ctor": [
+          "namespaceName",
+          "eventName"
+        ],
+        "ezType": "Gs2ScheduleEzEvent"
+      }
+    },
+    "Trigger": {
+      "arrays": [
+        {
+          "className": "Gs2BindScheduleTriggerArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2ScheduleEzTrigger",
+          "iterator": "Triggers",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindScheduleTriggerLoader",
+        "ctor": [
+          "namespaceName",
+          "triggerName"
+        ],
+        "ezType": "Gs2ScheduleEzTrigger"
+      }
+    }
+  },
+  "service": "schedule",
+  "unhostedActions": []
+}

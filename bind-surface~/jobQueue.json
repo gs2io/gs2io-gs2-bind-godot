@@ -1,0 +1,37 @@
+{
+  "actions": {
+    "Gs2JobQueue:Run": {
+      "domainModel": "User",
+      "ezName": "Run",
+      "loader": null,
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Job": {
+      "standalone": {
+        "className": "Gs2BindJobQueueJobLoader",
+        "ctor": [
+          "namespaceName",
+          "jobName"
+        ],
+        "ezType": "Gs2JobQueueEzJob"
+      }
+    },
+    "JobResult": {
+      "standalone": {
+        "className": "Gs2BindJobQueueJobResultLoader",
+        "ctor": [
+          "namespaceName",
+          "jobName",
+          "tryNumber"
+        ],
+        "ezType": "Gs2JobQueueEzJobResult"
+      }
+    }
+  },
+  "service": "jobQueue",
+  "unhostedActions": [
+    "Run"
+  ]
+}

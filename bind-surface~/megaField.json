@@ -1,0 +1,100 @@
+{
+  "actions": {
+    "Gs2MegaField:Action": {
+      "domainModel": "Spatial",
+      "ezName": "Update",
+      "loader": "Spatial",
+      "params": [
+        "position",
+        "scopes"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "AreaModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindMegaFieldAreaModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2MegaFieldEzAreaModel",
+          "iterator": "AreaModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMegaFieldAreaModelLoader",
+        "ctor": [
+          "namespaceName",
+          "areaModelName"
+        ],
+        "ezType": "Gs2MegaFieldEzAreaModel"
+      }
+    },
+    "AreaModel.layerModels": {
+      "arrays": [
+        {
+          "className": "Gs2BindMegaFieldAreaModelLayerModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "areaModelName"
+          ],
+          "ezType": "Gs2MegaFieldEzLayerModel"
+        }
+      ],
+      "element": "LayerModel",
+      "parent": "AreaModel",
+      "standalone": {
+        "className": "Gs2BindMegaFieldAreaModelLayerModelLoader",
+        "ctor": [
+          "namespaceName",
+          "areaModelName",
+          "layerModelIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "layerModelIndex"
+        },
+        "ezType": "Gs2MegaFieldEzLayerModel"
+      }
+    },
+    "LayerModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindMegaFieldLayerModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "areaModelName"
+          ],
+          "ezType": "Gs2MegaFieldEzLayerModel",
+          "iterator": "LayerModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindMegaFieldLayerModelLoader",
+        "ctor": [
+          "namespaceName",
+          "areaModelName",
+          "layerModelName"
+        ],
+        "ezType": "Gs2MegaFieldEzLayerModel"
+      }
+    },
+    "Spatial": {
+      "standalone": {
+        "className": "Gs2BindMegaFieldSpatialLoader",
+        "ctor": [
+          "namespaceName",
+          "areaModelName",
+          "layerModelName"
+        ],
+        "ezType": "Gs2MegaFieldEzSpatial"
+      }
+    }
+  },
+  "service": "megaField",
+  "unhostedActions": []
+}

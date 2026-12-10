@@ -1,0 +1,83 @@
+{
+  "actions": {
+    "Gs2Version:Accept": {
+      "domainModel": "AcceptVersion",
+      "ezName": "Accept",
+      "loader": "AcceptVersion",
+      "params": [
+        "version"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Version:CheckVersion": {
+      "domainModel": "Checker",
+      "ezName": "CheckVersion",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Version:DeleteAcceptVersion": {
+      "domainModel": "AcceptVersion",
+      "ezName": "Delete",
+      "loader": "AcceptVersion",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Version:Reject": {
+      "domainModel": "AcceptVersion",
+      "ezName": "Reject",
+      "loader": "AcceptVersion",
+      "params": [
+        "version"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "AcceptVersion": {
+      "arrays": [
+        {
+          "className": "Gs2BindVersionAcceptVersionArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2VersionEzAcceptVersion",
+          "iterator": "AcceptVersions",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindVersionAcceptVersionLoader",
+        "ctor": [
+          "namespaceName",
+          "versionName"
+        ],
+        "ezType": "Gs2VersionEzAcceptVersion"
+      }
+    },
+    "VersionModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindVersionVersionModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2VersionEzVersionModel",
+          "iterator": "VersionModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindVersionVersionModelLoader",
+        "ctor": [
+          "namespaceName",
+          "versionName"
+        ],
+        "ezType": "Gs2VersionEzVersionModel"
+      }
+    }
+  },
+  "service": "version",
+  "unhostedActions": [
+    "CheckVersion"
+  ]
+}

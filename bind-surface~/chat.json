@@ -1,0 +1,178 @@
+{
+  "actions": {
+    "Gs2Chat:CreateRoom": {
+      "domainModel": "User",
+      "ezName": "CreateRoom",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Chat:DeleteRoom": {
+      "domainModel": "Room",
+      "ezName": "DeleteRoom",
+      "loader": "Room",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Chat:Post": {
+      "domainModel": "Room",
+      "ezName": "Post",
+      "loader": "Room",
+      "params": [
+        "metadata",
+        "category"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Chat:Subscribe": {
+      "domainModel": "Subscribe",
+      "ezName": "Subscribe",
+      "loader": "Subscribe",
+      "methodName": "subscribe_action",
+      "params": [
+        "notificationTypes"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Chat:Unsubscribe": {
+      "domainModel": "Subscribe",
+      "ezName": "Unsubscribe",
+      "loader": "Subscribe",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Chat:UpdateNotificationType": {
+      "domainModel": "Subscribe",
+      "ezName": "UpdateSubscribeSetting",
+      "loader": "Subscribe",
+      "params": [
+        "notificationTypes"
+      ],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "CategoryModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindChatCategoryModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2ChatEzCategoryModel",
+          "iterator": "CategoryModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindChatCategoryModelLoader",
+        "ctor": [
+          "namespaceName",
+          "category"
+        ],
+        "ezType": "Gs2ChatEzCategoryModel"
+      }
+    },
+    "Message": {
+      "arrays": [
+        {
+          "className": "Gs2BindChatLatestMessageArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "roomName",
+            "password",
+            "category"
+          ],
+          "ezType": "Gs2ChatEzMessage",
+          "iterator": "LatestMessages",
+          "limit": true
+        },
+        {
+          "className": "Gs2BindChatMessageArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "roomName",
+            "password",
+            "category"
+          ],
+          "ezType": "Gs2ChatEzMessage",
+          "iterator": "Messages",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindChatMessageLoader",
+        "ctor": [
+          "namespaceName",
+          "roomName",
+          "messageName",
+          "password"
+        ],
+        "ezType": "Gs2ChatEzMessage"
+      }
+    },
+    "Room": {
+      "standalone": {
+        "className": "Gs2BindChatRoomLoader",
+        "ctor": [
+          "namespaceName",
+          "roomName",
+          "password"
+        ],
+        "ezType": "Gs2ChatEzRoom"
+      }
+    },
+    "Subscribe": {
+      "arrays": [
+        {
+          "className": "Gs2BindChatSubscribeArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "roomNamePrefix"
+          ],
+          "ezType": "Gs2ChatEzSubscribe",
+          "iterator": "Subscribes",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindChatSubscribeLoader",
+        "ctor": [
+          "namespaceName",
+          "roomName"
+        ],
+        "ezType": "Gs2ChatEzSubscribe"
+      }
+    },
+    "Subscribe.notificationTypes": {
+      "arrays": [
+        {
+          "className": "Gs2BindChatSubscribeNotificationTypeArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "roomName"
+          ],
+          "ezType": "Gs2ChatEzNotificationType"
+        }
+      ],
+      "element": "NotificationType",
+      "parent": "Subscribe",
+      "standalone": {
+        "className": "Gs2BindChatSubscribeNotificationTypeLoader",
+        "ctor": [
+          "namespaceName",
+          "roomName",
+          "notificationTypeCategory"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "notificationTypeCategory"
+        },
+        "ezType": "Gs2ChatEzNotificationType"
+      }
+    }
+  },
+  "service": "chat",
+  "unhostedActions": [
+    "CreateRoom"
+  ]
+}

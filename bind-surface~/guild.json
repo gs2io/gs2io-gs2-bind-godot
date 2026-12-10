@@ -1,0 +1,356 @@
+{
+  "actions": {
+    "Gs2Guild:AcceptRequest": {
+      "domainModel": "ReceiveMemberRequest",
+      "ezName": "AcceptRequest",
+      "loader": "ReceiveMemberRequest",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Guild:AddIgnoreUser": {
+      "domainModel": "Guild",
+      "ezName": "AddIgnoreUser",
+      "loader": "Guild",
+      "params": [
+        "userId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Guild:Assume": {
+      "domainModel": "User",
+      "ezName": "Assume",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Guild:BatchUpdateMemberRole": {
+      "domainModel": "Namespace",
+      "ezName": "BatchUpdateGuildMemberRole",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Guild:CreateGuild": {
+      "domainModel": "User",
+      "ezName": "CreateGuild",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Guild:DeleteGuild": {
+      "domainModel": "Guild",
+      "ezName": "DeleteGuild",
+      "loader": "Guild",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Guild:DeleteIgnoreUser": {
+      "domainModel": "IgnoreUser",
+      "ezName": "DeleteIgnoreUser",
+      "loader": "IgnoreUser",
+      "params": [
+        "userId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Guild:DeleteMember": {
+      "domainModel": "Guild",
+      "ezName": "DeleteMemberFromGuild",
+      "loader": "Guild",
+      "params": [
+        "targetUserId"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Guild:DeleteRequest": {
+      "domainModel": "User",
+      "ezName": "CancelRequest",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Guild:PromoteSeniorMember": {
+      "domainModel": "Guild",
+      "ezName": "PromoteSeniorMember",
+      "loader": "Guild",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Guild:RejectRequest": {
+      "domainModel": "ReceiveMemberRequest",
+      "ezName": "RejectRequest",
+      "loader": "ReceiveMemberRequest",
+      "params": [],
+      "stampSheet": false
+    },
+    "Gs2Guild:SendRequest": {
+      "domainModel": "User",
+      "ezName": "SendRequest",
+      "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Guild:UpdateGuild": {
+      "domainModel": "Guild",
+      "ezName": "UpdateGuild",
+      "loader": "Guild",
+      "params": [
+        "displayName",
+        "joinPolicy",
+        "attribute1",
+        "attribute2",
+        "attribute3",
+        "attribute4",
+        "attribute5",
+        "metadata",
+        "customRoles",
+        "guildMemberDefaultRole"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Guild:UpdateMemberMetadata": {
+      "domainModel": "JoinedGuild",
+      "ezName": "UpdateMemberMetadata",
+      "loader": "JoinedGuild",
+      "params": [
+        "metadata"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Guild:UpdateMemberRole": {
+      "domainModel": "Guild",
+      "ezName": "UpdateGuildMemberRole",
+      "loader": "Guild",
+      "params": [
+        "targetUserId",
+        "roleName"
+      ],
+      "stampSheet": false
+    },
+    "Gs2Guild:Withdrawal": {
+      "domainModel": "JoinedGuild",
+      "ezName": "WithdrawGuild",
+      "loader": "JoinedGuild",
+      "params": [],
+      "stampSheet": false
+    }
+  },
+  "loaders": {
+    "Guild": {
+      "standalone": {
+        "className": "Gs2BindGuildGuildLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName"
+        ],
+        "ezType": "Gs2GuildEzGuild"
+      }
+    },
+    "Guild.customRoles": {
+      "arrays": [
+        {
+          "className": "Gs2BindGuildGuildRoleModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "guildModelName"
+          ],
+          "ezType": "Gs2GuildEzRoleModel"
+        }
+      ],
+      "element": "RoleModel",
+      "parent": "Guild",
+      "standalone": {
+        "className": "Gs2BindGuildGuildRoleModelLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName",
+          "roleModelName"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "roleModelName"
+        },
+        "ezType": "Gs2GuildEzRoleModel"
+      }
+    },
+    "Guild.members": {
+      "arrays": [
+        {
+          "className": "Gs2BindGuildGuildMemberArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "guildModelName"
+          ],
+          "ezType": "Gs2GuildEzMember"
+        }
+      ],
+      "element": "Member",
+      "parent": "Guild",
+      "standalone": {
+        "className": "Gs2BindGuildGuildMemberLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName",
+          "memberUserId"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "memberUserId"
+        },
+        "ezType": "Gs2GuildEzMember"
+      }
+    },
+    "GuildModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindGuildGuildModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2GuildEzGuildModel",
+          "iterator": "GuildModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGuildGuildModelLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName"
+        ],
+        "ezType": "Gs2GuildEzGuildModel"
+      }
+    },
+    "GuildModel.roles": {
+      "arrays": [
+        {
+          "className": "Gs2BindGuildGuildModelRoleModelArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "guildModelName"
+          ],
+          "ezType": "Gs2GuildEzRoleModel"
+        }
+      ],
+      "element": "RoleModel",
+      "parent": "GuildModel",
+      "standalone": {
+        "className": "Gs2BindGuildGuildModelRoleModelLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName",
+          "roleModelIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "roleModelIndex"
+        },
+        "ezType": "Gs2GuildEzRoleModel"
+      }
+    },
+    "IgnoreUser": {
+      "arrays": [
+        {
+          "className": "Gs2BindGuildIgnoreUserArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "guildModelName"
+          ],
+          "ezType": "Gs2GuildEzIgnoreUser",
+          "iterator": "IgnoreUsers",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGuildIgnoreUserLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName"
+        ],
+        "ezType": "Gs2GuildEzIgnoreUser"
+      }
+    },
+    "JoinedGuild": {
+      "arrays": [
+        {
+          "className": "Gs2BindGuildJoinedGuildArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "guildModelName"
+          ],
+          "ezType": "Gs2GuildEzJoinedGuild",
+          "iterator": "JoinedGuilds",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGuildJoinedGuildLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName",
+          "guildName"
+        ],
+        "ezType": "Gs2GuildEzJoinedGuild"
+      }
+    },
+    "LastGuildMasterActivity": {
+      "standalone": {
+        "className": "Gs2BindGuildLastGuildMasterActivityLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName"
+        ],
+        "ezType": "Gs2GuildEzLastGuildMasterActivity"
+      }
+    },
+    "ReceiveMemberRequest": {
+      "arrays": [
+        {
+          "className": "Gs2BindGuildReceiveMemberRequestArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "guildModelName"
+          ],
+          "ezType": "Gs2GuildEzReceiveMemberRequest",
+          "iterator": "ReceiveRequests",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGuildReceiveMemberRequestLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName",
+          "fromUserId"
+        ],
+        "ezType": "Gs2GuildEzReceiveMemberRequest"
+      }
+    },
+    "SendMemberRequest": {
+      "arrays": [
+        {
+          "className": "Gs2BindGuildSendMemberRequestArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "guildModelName"
+          ],
+          "ezType": "Gs2GuildEzSendMemberRequest",
+          "iterator": "SendRequests",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGuildSendMemberRequestLoader",
+        "ctor": [
+          "namespaceName",
+          "guildModelName",
+          "guildName"
+        ],
+        "ezType": "Gs2GuildEzSendMemberRequest"
+      }
+    }
+  },
+  "service": "guild",
+  "unhostedActions": [
+    "Assume",
+    "BatchUpdateGuildMemberRole",
+    "CancelRequest",
+    "CreateGuild",
+    "SendRequest"
+  ]
+}
