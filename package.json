@@ -1,6 +1,6 @@
 {
   "name": "io.gs2.godot.bind",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "displayName": "GS2 Bind for Godot 4",
   "description": "Auto-generated uniform loader, subscription, and action bindings over GS2 SDK for Godot.",
   "license": "Apache-2.0",

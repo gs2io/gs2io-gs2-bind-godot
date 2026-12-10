@@ -102,7 +102,7 @@ jobs:
             git config user.name "${GITHUB_USER}"
             git add package.json plugin.cfg
             git commit -m "Release io.gs2.godot.bind ${version} [skip ci]"
-            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${auth_b64}" push "https://github.com/${CIRCLE_PROJECT_USERNAME}/${CIRCLE_PROJECT_REPONAME}.git" HEAD:main
+            GIT_CONFIG_GLOBAL=/dev/null git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${auth_b64}" push "https://github.com/${CIRCLE_PROJECT_USERNAME}/${CIRCLE_PROJECT_REPONAME}.git" HEAD:main
 
 workflows:
   validate-and-publish:
