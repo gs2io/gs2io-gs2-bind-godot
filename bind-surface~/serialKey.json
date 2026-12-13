@@ -5,6 +5,7 @@
       "ezName": "UseSerialCode",
       "loader": "SerialKey",
       "params": [],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -26,7 +27,8 @@
           "namespaceName",
           "serialKeyCode"
         ],
-        "ezType": "Gs2SerialKeyEzSerialKey"
+        "ezType": "Gs2SerialKeyEzSerialKey",
+        "session": true
       }
     }
   },

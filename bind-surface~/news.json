@@ -5,6 +5,7 @@
       "ezName": "GetContentsUrl",
       "loader": "News",
       "params": [],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -18,7 +19,8 @@
           ],
           "ezType": "Gs2NewsEzNews",
           "iterator": "Newses",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -26,7 +28,8 @@
         "ctor": [
           "namespaceName"
         ],
-        "ezType": "Gs2NewsEzNews"
+        "ezType": "Gs2NewsEzNews",
+        "session": true
       }
     }
   },

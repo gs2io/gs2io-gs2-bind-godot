@@ -7,6 +7,7 @@
       "params": [
         "propertyIds"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -66,7 +67,8 @@
           "namespaceName",
           "experienceName"
         ],
-        "ezType": "Gs2ExperienceEzLevelSync"
+        "ezType": "Gs2ExperienceEzLevelSync",
+        "session": true
       }
     },
     "Status": {
@@ -79,7 +81,8 @@
           ],
           "ezType": "Gs2ExperienceEzStatus",
           "iterator": "Statuses",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -89,7 +92,8 @@
           "experienceName",
           "propertyId"
         ],
-        "ezType": "Gs2ExperienceEzStatus"
+        "ezType": "Gs2ExperienceEzStatus",
+        "session": true
       }
     }
   },

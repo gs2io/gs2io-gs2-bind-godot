@@ -24,7 +24,8 @@
           "numberOfPlayer",
           "keyId"
         ],
-        "ezType": "Gs2SeasonRatingEzSignedBallot"
+        "ezType": "Gs2SeasonRatingEzSignedBallot",
+        "session": true
       }
     },
     "SeasonModel": {

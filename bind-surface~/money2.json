@@ -4,12 +4,14 @@
       "domainModel": "User",
       "ezName": "AllocateSubscriptionStatus",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Money2:TakeoverSubscriptionStatus": {
       "domainModel": "User",
       "ezName": "TakeOverSubscriptionStatus",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Money2:Withdraw": {
@@ -20,6 +22,7 @@
         "withdrawCount",
         "paidOnly"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -54,7 +57,8 @@
           ],
           "ezType": "Gs2Money2EzSubscriptionStatus",
           "iterator": "SubscriptionStatuses",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -63,7 +67,8 @@
           "namespaceName",
           "contentName"
         ],
-        "ezType": "Gs2Money2EzSubscriptionStatus"
+        "ezType": "Gs2Money2EzSubscriptionStatus",
+        "session": true
       }
     },
     "SubscriptionStatus.detail": {
@@ -74,7 +79,8 @@
             "namespaceName",
             "contentName"
           ],
-          "ezType": "Gs2Money2EzSubscribeTransaction"
+          "ezType": "Gs2Money2EzSubscribeTransaction",
+          "session": true
         }
       ],
       "element": "SubscribeTransaction",
@@ -90,7 +96,8 @@
           "kind": "index",
           "name": "subscribeTransactionIndex"
         },
-        "ezType": "Gs2Money2EzSubscribeTransaction"
+        "ezType": "Gs2Money2EzSubscribeTransaction",
+        "session": true
       }
     },
     "Wallet": {
@@ -102,7 +109,8 @@
           ],
           "ezType": "Gs2Money2EzWallet",
           "iterator": "Wallets",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -111,7 +119,8 @@
           "namespaceName",
           "slot"
         ],
-        "ezType": "Gs2Money2EzWallet"
+        "ezType": "Gs2Money2EzWallet",
+        "session": true
       }
     }
   },

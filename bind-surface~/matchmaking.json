@@ -5,12 +5,14 @@
       "ezName": "CancelMatchmaking",
       "loader": "Gathering",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Matchmaking:CreateGathering": {
       "domainModel": "User",
       "ezName": "CreateGathering",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Matchmaking:EarlyComplete": {
@@ -18,6 +20,7 @@
       "ezName": "EarlyCompleteMatchmaking",
       "loader": "Gathering",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Matchmaking:Ping": {
@@ -25,6 +28,7 @@
       "ezName": "Ping",
       "loader": "Gathering",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Matchmaking:UpdateGathering": {
@@ -34,6 +38,7 @@
       "params": [
         "attributeRanges"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Matchmaking:Vote": {
@@ -60,7 +65,8 @@
           "numberOfPlayer",
           "keyId"
         ],
-        "ezType": "Gs2MatchmakingEzSignedBallot"
+        "ezType": "Gs2MatchmakingEzSignedBallot",
+        "session": true
       }
     },
     "Gathering": {
@@ -70,7 +76,8 @@
           "namespaceName",
           "gatheringName"
         ],
-        "ezType": "Gs2MatchmakingEzGathering"
+        "ezType": "Gs2MatchmakingEzGathering",
+        "session": true
       }
     },
     "Gathering.attributeRanges": {
@@ -81,7 +88,8 @@
             "namespaceName",
             "gatheringName"
           ],
-          "ezType": "Gs2MatchmakingEzAttributeRange"
+          "ezType": "Gs2MatchmakingEzAttributeRange",
+          "session": true
         }
       ],
       "element": "AttributeRange",
@@ -97,7 +105,8 @@
           "kind": "member",
           "name": "attributeRangeName"
         },
-        "ezType": "Gs2MatchmakingEzAttributeRange"
+        "ezType": "Gs2MatchmakingEzAttributeRange",
+        "session": true
       }
     },
     "Gathering.capacityOfRoles": {
@@ -108,7 +117,8 @@
             "namespaceName",
             "gatheringName"
           ],
-          "ezType": "Gs2MatchmakingEzCapacityOfRole"
+          "ezType": "Gs2MatchmakingEzCapacityOfRole",
+          "session": true
         }
       ],
       "element": "CapacityOfRole",
@@ -124,7 +134,8 @@
           "kind": "member",
           "name": "capacityOfRoleRoleName"
         },
-        "ezType": "Gs2MatchmakingEzCapacityOfRole"
+        "ezType": "Gs2MatchmakingEzCapacityOfRole",
+        "session": true
       }
     },
     "Gathering.capacityOfRoles.participants": {
@@ -136,7 +147,8 @@
             "gatheringName",
             "capacityOfRoleRoleName"
           ],
-          "ezType": "Gs2MatchmakingEzPlayer"
+          "ezType": "Gs2MatchmakingEzPlayer",
+          "session": true
         }
       ],
       "element": "Player",
@@ -153,7 +165,8 @@
           "kind": "member",
           "name": "playerUserId"
         },
-        "ezType": "Gs2MatchmakingEzPlayer"
+        "ezType": "Gs2MatchmakingEzPlayer",
+        "session": true
       }
     },
     "Gathering.capacityOfRoles.participants.attributes": {
@@ -166,7 +179,8 @@
             "capacityOfRoleRoleName",
             "playerUserId"
           ],
-          "ezType": "Gs2MatchmakingEzAttribute"
+          "ezType": "Gs2MatchmakingEzAttribute",
+          "session": true
         }
       ],
       "element": "Attribute",
@@ -184,7 +198,8 @@
           "kind": "member",
           "name": "attributeName"
         },
-        "ezType": "Gs2MatchmakingEzAttribute"
+        "ezType": "Gs2MatchmakingEzAttribute",
+        "session": true
       }
     },
     "JoinedSeasonGathering": {
@@ -198,7 +213,8 @@
           ],
           "ezType": "Gs2MatchmakingEzJoinedSeasonGathering",
           "iterator": "JoinedSeasonGatherings",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -208,7 +224,8 @@
           "seasonName",
           "season"
         ],
-        "ezType": "Gs2MatchmakingEzJoinedSeasonGathering"
+        "ezType": "Gs2MatchmakingEzJoinedSeasonGathering",
+        "session": true
       }
     },
     "Rating": {
@@ -220,7 +237,8 @@
           ],
           "ezType": "Gs2MatchmakingEzRating",
           "iterator": "Ratings",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -229,7 +247,8 @@
           "namespaceName",
           "ratingName"
         ],
-        "ezType": "Gs2MatchmakingEzRating"
+        "ezType": "Gs2MatchmakingEzRating",
+        "session": true
       }
     },
     "RatingModel": {
@@ -263,7 +282,8 @@
           "tier",
           "seasonGatheringName"
         ],
-        "ezType": "Gs2MatchmakingEzSeasonGathering"
+        "ezType": "Gs2MatchmakingEzSeasonGathering",
+        "session": true
       }
     },
     "SeasonModel": {

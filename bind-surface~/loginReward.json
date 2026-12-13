@@ -8,6 +8,7 @@
         "stepNumber",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "ReceiveStatus"
     },
@@ -18,6 +19,7 @@
       "params": [
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "ReceiveStatus"
     }
@@ -163,7 +165,8 @@
           ],
           "ezType": "Gs2LoginRewardEzReceiveStatus",
           "iterator": "ReceiveStatuses",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -172,7 +175,8 @@
           "namespaceName",
           "bonusModelName"
         ],
-        "ezType": "Gs2LoginRewardEzReceiveStatus"
+        "ezType": "Gs2LoginRewardEzReceiveStatus",
+        "session": true
       }
     }
   },

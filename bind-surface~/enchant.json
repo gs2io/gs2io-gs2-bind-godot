@@ -9,6 +9,7 @@
         "parameterValueName",
         "parameterCount"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -71,7 +72,8 @@
           ],
           "ezType": "Gs2EnchantEzBalanceParameterStatus",
           "iterator": "BalanceParameterStatuses",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -81,7 +83,8 @@
           "parameterName",
           "propertyId"
         ],
-        "ezType": "Gs2EnchantEzBalanceParameterStatus"
+        "ezType": "Gs2EnchantEzBalanceParameterStatus",
+        "session": true
       }
     },
     "BalanceParameterStatus.parameterValues": {
@@ -93,7 +96,8 @@
             "parameterName",
             "propertyId"
           ],
-          "ezType": "Gs2EnchantEzBalanceParameterValue"
+          "ezType": "Gs2EnchantEzBalanceParameterValue",
+          "session": true
         }
       ],
       "element": "BalanceParameterValue",
@@ -110,7 +114,8 @@
           "kind": "member",
           "name": "balanceParameterValueName"
         },
-        "ezType": "Gs2EnchantEzBalanceParameterValue"
+        "ezType": "Gs2EnchantEzBalanceParameterValue",
+        "session": true
       }
     },
     "RarityParameterModel": {
@@ -198,7 +203,8 @@
           ],
           "ezType": "Gs2EnchantEzRarityParameterStatus",
           "iterator": "RarityParameterStatuses",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -208,7 +214,8 @@
           "parameterName",
           "propertyId"
         ],
-        "ezType": "Gs2EnchantEzRarityParameterStatus"
+        "ezType": "Gs2EnchantEzRarityParameterStatus",
+        "session": true
       }
     },
     "RarityParameterStatus.parameterValues": {
@@ -220,7 +227,8 @@
             "parameterName",
             "propertyId"
           ],
-          "ezType": "Gs2EnchantEzRarityParameterValue"
+          "ezType": "Gs2EnchantEzRarityParameterValue",
+          "session": true
         }
       ],
       "element": "RarityParameterValue",
@@ -237,7 +245,8 @@
           "kind": "member",
           "name": "rarityParameterValueName"
         },
-        "ezType": "Gs2EnchantEzRarityParameterValue"
+        "ezType": "Gs2EnchantEzRarityParameterValue",
+        "session": true
       }
     }
   },

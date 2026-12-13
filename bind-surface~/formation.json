@@ -5,6 +5,7 @@
       "ezName": "DeleteForm",
       "loader": "Form",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Formation:DeletePropertyForm": {
@@ -12,6 +13,7 @@
       "ezName": "DeletePropertyForm",
       "loader": "PropertyForm",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Formation:SetFormWithSignature": {
@@ -22,6 +24,7 @@
         "slots",
         "keyId"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Formation:SetFormWithVerify": {
@@ -31,6 +34,7 @@
       "params": [
         "slots"
       ],
+      "session": true,
       "stampSheet": false,
       "studioModel": "Form"
     },
@@ -42,6 +46,7 @@
         "slots",
         "keyId"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Formation:SetPropertyFormWithVerify": {
@@ -51,6 +56,7 @@
       "params": [
         "slots"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -65,7 +71,8 @@
           ],
           "ezType": "Gs2FormationEzForm",
           "iterator": "Forms",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -75,7 +82,8 @@
           "moldModelName",
           "index"
         ],
-        "ezType": "Gs2FormationEzForm"
+        "ezType": "Gs2FormationEzForm",
+        "session": true
       }
     },
     "Form.slots": {
@@ -87,7 +95,8 @@
             "moldModelName",
             "index"
           ],
-          "ezType": "Gs2FormationEzSlot"
+          "ezType": "Gs2FormationEzSlot",
+          "session": true
         }
       ],
       "element": "Slot",
@@ -104,7 +113,8 @@
           "kind": "member",
           "name": "slotName"
         },
-        "ezType": "Gs2FormationEzSlot"
+        "ezType": "Gs2FormationEzSlot",
+        "session": true
       }
     },
     "FormModel": {
@@ -153,7 +163,8 @@
           ],
           "ezType": "Gs2FormationEzMold",
           "iterator": "Molds",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -162,7 +173,8 @@
           "namespaceName",
           "moldModelName"
         ],
-        "ezType": "Gs2FormationEzMold"
+        "ezType": "Gs2FormationEzMold",
+        "session": true
       }
     },
     "MoldModel": {
@@ -223,7 +235,8 @@
           ],
           "ezType": "Gs2FormationEzPropertyForm",
           "iterator": "PropertyForms",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -233,7 +246,8 @@
           "propertyFormModelName",
           "propertyId"
         ],
-        "ezType": "Gs2FormationEzPropertyForm"
+        "ezType": "Gs2FormationEzPropertyForm",
+        "session": true
       }
     },
     "PropertyForm.slots": {
@@ -245,7 +259,8 @@
             "propertyFormModelName",
             "propertyId"
           ],
-          "ezType": "Gs2FormationEzSlot"
+          "ezType": "Gs2FormationEzSlot",
+          "session": true
         }
       ],
       "element": "Slot",
@@ -262,7 +277,8 @@
           "kind": "member",
           "name": "slotName"
         },
-        "ezType": "Gs2FormationEzSlot"
+        "ezType": "Gs2FormationEzSlot",
+        "session": true
       }
     },
     "PropertyFormModel": {

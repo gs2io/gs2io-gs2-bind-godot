@@ -5,6 +5,7 @@
       "ezName": "DeleteDataObject",
       "loader": "DataObject",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Datastore:DoneUpload": {
@@ -12,12 +13,14 @@
       "ezName": "DoneUpload",
       "loader": "DataObject",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Datastore:PrepareDownload": {
       "domainModel": "User",
       "ezName": "PrepareDownload",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Datastore:PrepareDownloadByUserIdAndDataObjectName": {
@@ -34,6 +37,7 @@
       "ezName": "PrepareDownloadOwnData",
       "loader": "DataObject",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Datastore:PrepareReUpload": {
@@ -43,12 +47,14 @@
       "params": [
         "contentType"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Datastore:PrepareUpload": {
       "domainModel": "User",
       "ezName": "PrepareUpload",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Datastore:RestoreDataObject": {
@@ -65,6 +71,7 @@
         "scope",
         "allowUserIds"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -79,7 +86,8 @@
           ],
           "ezType": "Gs2DatastoreEzDataObject",
           "iterator": "DataObjects",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -88,7 +96,8 @@
           "namespaceName",
           "dataObjectName"
         ],
-        "ezType": "Gs2DatastoreEzDataObject"
+        "ezType": "Gs2DatastoreEzDataObject",
+        "session": true
       }
     },
     "DataObjectHistory": {
@@ -101,7 +110,8 @@
           ],
           "ezType": "Gs2DatastoreEzDataObjectHistory",
           "iterator": "DataObjectHistories",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -111,7 +121,8 @@
           "dataObjectName",
           "generation"
         ],
-        "ezType": "Gs2DatastoreEzDataObjectHistory"
+        "ezType": "Gs2DatastoreEzDataObjectHistory",
+        "session": true
       }
     }
   },

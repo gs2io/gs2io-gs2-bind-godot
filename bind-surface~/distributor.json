@@ -10,18 +10,21 @@
       "domainModel": "Distribute",
       "ezName": "FreezeMasterData",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Distributor:FreezeMasterDataBySignedTimestamp": {
       "domainModel": "Distribute",
       "ezName": "FreezeMasterDataBySignedTimestamp",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Distributor:SetTransactionDefaultConfig": {
       "domainModel": "Namespace",
       "ezName": "SetDefaultConfig",
       "loader": null,
+      "session": true,
       "stampSheet": false
     }
   },
@@ -54,7 +57,8 @@
           "namespaceName",
           "transactionId"
         ],
-        "ezType": "Gs2DistributorEzStampSheetResult"
+        "ezType": "Gs2DistributorEzStampSheetResult",
+        "session": true
       }
     },
     "StampSheetResult.taskRequests": {
@@ -65,7 +69,8 @@
             "namespaceName",
             "transactionId"
           ],
-          "ezType": "Gs2EzConsumeAction"
+          "ezType": "Gs2EzConsumeAction",
+          "session": true
         }
       ],
       "element": "ConsumeAction",
@@ -81,7 +86,8 @@
           "kind": "index",
           "name": "consumeActionIndex"
         },
-        "ezType": "Gs2EzConsumeAction"
+        "ezType": "Gs2EzConsumeAction",
+        "session": true
       }
     },
     "TransactionResult": {
@@ -91,7 +97,8 @@
           "namespaceName",
           "transactionId"
         ],
-        "ezType": "Gs2DistributorEzTransactionResult"
+        "ezType": "Gs2DistributorEzTransactionResult",
+        "session": true
       }
     },
     "TransactionResult.acquireResults": {
@@ -102,7 +109,8 @@
             "namespaceName",
             "transactionId"
           ],
-          "ezType": "Gs2DistributorEzAcquireActionResult"
+          "ezType": "Gs2DistributorEzAcquireActionResult",
+          "session": true
         }
       ],
       "element": "AcquireActionResult",
@@ -118,7 +126,8 @@
           "kind": "index",
           "name": "acquireActionResultIndex"
         },
-        "ezType": "Gs2DistributorEzAcquireActionResult"
+        "ezType": "Gs2DistributorEzAcquireActionResult",
+        "session": true
       }
     },
     "TransactionResult.consumeResults": {
@@ -129,7 +138,8 @@
             "namespaceName",
             "transactionId"
           ],
-          "ezType": "Gs2DistributorEzConsumeActionResult"
+          "ezType": "Gs2DistributorEzConsumeActionResult",
+          "session": true
         }
       ],
       "element": "ConsumeActionResult",
@@ -145,7 +155,8 @@
           "kind": "index",
           "name": "consumeActionResultIndex"
         },
-        "ezType": "Gs2DistributorEzConsumeActionResult"
+        "ezType": "Gs2DistributorEzConsumeActionResult",
+        "session": true
       }
     },
     "TransactionResult.verifyResults": {
@@ -156,7 +167,8 @@
             "namespaceName",
             "transactionId"
           ],
-          "ezType": "Gs2DistributorEzVerifyActionResult"
+          "ezType": "Gs2DistributorEzVerifyActionResult",
+          "session": true
         }
       ],
       "element": "VerifyActionResult",
@@ -172,7 +184,8 @@
           "kind": "index",
           "name": "verifyActionResultIndex"
         },
-        "ezType": "Gs2DistributorEzVerifyActionResult"
+        "ezType": "Gs2DistributorEzVerifyActionResult",
+        "session": true
       }
     }
   },

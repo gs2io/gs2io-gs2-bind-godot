@@ -8,6 +8,7 @@
         "position",
         "scopes"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -91,7 +92,8 @@
           "areaModelName",
           "layerModelName"
         ],
-        "ezType": "Gs2MegaFieldEzSpatial"
+        "ezType": "Gs2MegaFieldEzSpatial",
+        "session": true
       }
     }
   },
