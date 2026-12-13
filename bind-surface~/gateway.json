@@ -5,6 +5,7 @@
       "ezName": "DeleteFirebaseToken",
       "loader": "FirebaseToken",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Gateway:SetFirebaseToken": {
@@ -15,6 +16,7 @@
         "token",
         "locale"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Gateway:SetUserId": {
@@ -26,6 +28,7 @@
         "sessionId",
         "force"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -36,7 +39,8 @@
         "ctor": [
           "namespaceName"
         ],
-        "ezType": "Gs2GatewayEzFirebaseToken"
+        "ezType": "Gs2GatewayEzFirebaseToken",
+        "session": true
       }
     },
     "WebSocketSession": {
@@ -45,7 +49,8 @@
         "ctor": [
           "namespaceName"
         ],
-        "ezType": "Gs2GatewayEzWebSocketSession"
+        "ezType": "Gs2GatewayEzWebSocketSession",
+        "session": true
       }
     }
   },

@@ -69,6 +69,16 @@ func subscribe_with_initial_call(callback: Callable) -> Gs2AsyncResult:
 
 
 
+func apply_black_list(
+) -> Gs2AsyncResult:
+	var session = _session
+	var target = _ez.friend.namespace_(namespace_name).me(session).black_list()
+	var result: Gs2AsyncResult = await target.apply_black_list()
+	if result.error != null:
+		return result
+	return result
+
+
 func register_black_list(
 	target_user_id
 ) -> Gs2AsyncResult:

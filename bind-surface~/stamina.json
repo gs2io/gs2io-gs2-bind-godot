@@ -5,6 +5,7 @@
       "ezName": "Apply",
       "loader": "Stamina",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Stamina:ConsumeStamina": {
@@ -14,6 +15,7 @@
       "params": [
         "consumeValue"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Stamina:SetMaxValueByStatus": {
@@ -25,6 +27,7 @@
         "signedStatusSignature",
         "keyId"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Stamina:SetRecoverIntervalByStatus": {
@@ -36,6 +39,7 @@
         "signedStatusSignature",
         "keyId"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Stamina:SetRecoverValueByStatus": {
@@ -47,6 +51,7 @@
         "signedStatusSignature",
         "keyId"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -60,7 +65,8 @@
           ],
           "ezType": "Gs2StaminaEzStamina",
           "iterator": "Staminas",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -69,7 +75,8 @@
           "namespaceName",
           "staminaName"
         ],
-        "ezType": "Gs2StaminaEzStamina"
+        "ezType": "Gs2StaminaEzStamina",
+        "session": true
       }
     },
     "StaminaModel": {

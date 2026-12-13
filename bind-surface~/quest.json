@@ -5,6 +5,7 @@
       "ezName": "DeleteProgress",
       "loader": "Progress",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Quest:End": {
@@ -16,6 +17,7 @@
         "rewards",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "Progress"
     },
@@ -27,6 +29,7 @@
         "force",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "QuestModel"
     }
@@ -41,7 +44,8 @@
           ],
           "ezType": "Gs2QuestEzCompletedQuestList",
           "iterator": "CompletedQuestLists",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -50,7 +54,8 @@
           "namespaceName",
           "questGroupName"
         ],
-        "ezType": "Gs2QuestEzCompletedQuestList"
+        "ezType": "Gs2QuestEzCompletedQuestList",
+        "session": true
       }
     },
     "Progress": {
@@ -59,7 +64,8 @@
         "ctor": [
           "namespaceName"
         ],
-        "ezType": "Gs2QuestEzProgress"
+        "ezType": "Gs2QuestEzProgress",
+        "session": true
       }
     },
     "Progress.failedRewards": {
@@ -69,7 +75,8 @@
           "ctor": [
             "namespaceName"
           ],
-          "ezType": "Gs2QuestEzReward"
+          "ezType": "Gs2QuestEzReward",
+          "session": true
         }
       ],
       "element": "FailedReward",
@@ -84,7 +91,8 @@
           "kind": "index",
           "name": "failedRewardIndex"
         },
-        "ezType": "Gs2QuestEzReward"
+        "ezType": "Gs2QuestEzReward",
+        "session": true
       }
     },
     "Progress.rewards": {
@@ -94,7 +102,8 @@
           "ctor": [
             "namespaceName"
           ],
-          "ezType": "Gs2QuestEzReward"
+          "ezType": "Gs2QuestEzReward",
+          "session": true
         }
       ],
       "element": "Reward",
@@ -109,7 +118,8 @@
           "kind": "index",
           "name": "rewardIndex"
         },
-        "ezType": "Gs2QuestEzReward"
+        "ezType": "Gs2QuestEzReward",
+        "session": true
       }
     },
     "QuestGroupModel": {

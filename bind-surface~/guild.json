@@ -5,6 +5,7 @@
       "ezName": "AcceptRequest",
       "loader": "ReceiveMemberRequest",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:AddIgnoreUser": {
@@ -14,24 +15,28 @@
       "params": [
         "userId"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:Assume": {
       "domainModel": "User",
       "ezName": "Assume",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:BatchUpdateMemberRole": {
       "domainModel": "Namespace",
       "ezName": "BatchUpdateGuildMemberRole",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:CreateGuild": {
       "domainModel": "User",
       "ezName": "CreateGuild",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:DeleteGuild": {
@@ -39,6 +44,7 @@
       "ezName": "DeleteGuild",
       "loader": "Guild",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:DeleteIgnoreUser": {
@@ -48,6 +54,7 @@
       "params": [
         "userId"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:DeleteMember": {
@@ -57,12 +64,14 @@
       "params": [
         "targetUserId"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:DeleteRequest": {
       "domainModel": "User",
       "ezName": "CancelRequest",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:PromoteSeniorMember": {
@@ -70,6 +79,7 @@
       "ezName": "PromoteSeniorMember",
       "loader": "Guild",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:RejectRequest": {
@@ -77,12 +87,14 @@
       "ezName": "RejectRequest",
       "loader": "ReceiveMemberRequest",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:SendRequest": {
       "domainModel": "User",
       "ezName": "SendRequest",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:UpdateGuild": {
@@ -101,6 +113,7 @@
         "customRoles",
         "guildMemberDefaultRole"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:UpdateMemberMetadata": {
@@ -110,6 +123,7 @@
       "params": [
         "metadata"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:UpdateMemberRole": {
@@ -120,6 +134,7 @@
         "targetUserId",
         "roleName"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Guild:Withdrawal": {
@@ -127,6 +142,7 @@
       "ezName": "WithdrawGuild",
       "loader": "JoinedGuild",
       "params": [],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -138,7 +154,8 @@
           "namespaceName",
           "guildModelName"
         ],
-        "ezType": "Gs2GuildEzGuild"
+        "ezType": "Gs2GuildEzGuild",
+        "session": true
       }
     },
     "Guild.customRoles": {
@@ -149,7 +166,8 @@
             "namespaceName",
             "guildModelName"
           ],
-          "ezType": "Gs2GuildEzRoleModel"
+          "ezType": "Gs2GuildEzRoleModel",
+          "session": true
         }
       ],
       "element": "RoleModel",
@@ -165,7 +183,8 @@
           "kind": "member",
           "name": "roleModelName"
         },
-        "ezType": "Gs2GuildEzRoleModel"
+        "ezType": "Gs2GuildEzRoleModel",
+        "session": true
       }
     },
     "Guild.members": {
@@ -176,7 +195,8 @@
             "namespaceName",
             "guildModelName"
           ],
-          "ezType": "Gs2GuildEzMember"
+          "ezType": "Gs2GuildEzMember",
+          "session": true
         }
       ],
       "element": "Member",
@@ -192,7 +212,8 @@
           "kind": "member",
           "name": "memberUserId"
         },
-        "ezType": "Gs2GuildEzMember"
+        "ezType": "Gs2GuildEzMember",
+        "session": true
       }
     },
     "GuildModel": {
@@ -253,7 +274,8 @@
           ],
           "ezType": "Gs2GuildEzIgnoreUser",
           "iterator": "IgnoreUsers",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -262,7 +284,8 @@
           "namespaceName",
           "guildModelName"
         ],
-        "ezType": "Gs2GuildEzIgnoreUser"
+        "ezType": "Gs2GuildEzIgnoreUser",
+        "session": true
       }
     },
     "JoinedGuild": {
@@ -275,7 +298,8 @@
           ],
           "ezType": "Gs2GuildEzJoinedGuild",
           "iterator": "JoinedGuilds",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -285,7 +309,8 @@
           "guildModelName",
           "guildName"
         ],
-        "ezType": "Gs2GuildEzJoinedGuild"
+        "ezType": "Gs2GuildEzJoinedGuild",
+        "session": true
       }
     },
     "LastGuildMasterActivity": {
@@ -295,7 +320,8 @@
           "namespaceName",
           "guildModelName"
         ],
-        "ezType": "Gs2GuildEzLastGuildMasterActivity"
+        "ezType": "Gs2GuildEzLastGuildMasterActivity",
+        "session": true
       }
     },
     "ReceiveMemberRequest": {
@@ -308,7 +334,8 @@
           ],
           "ezType": "Gs2GuildEzReceiveMemberRequest",
           "iterator": "ReceiveRequests",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -318,7 +345,8 @@
           "guildModelName",
           "fromUserId"
         ],
-        "ezType": "Gs2GuildEzReceiveMemberRequest"
+        "ezType": "Gs2GuildEzReceiveMemberRequest",
+        "session": true
       }
     },
     "SendMemberRequest": {
@@ -331,7 +359,8 @@
           ],
           "ezType": "Gs2GuildEzSendMemberRequest",
           "iterator": "SendRequests",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -341,7 +370,8 @@
           "guildModelName",
           "guildName"
         ],
-        "ezType": "Gs2GuildEzSendMemberRequest"
+        "ezType": "Gs2GuildEzSendMemberRequest",
+        "session": true
       }
     }
   },

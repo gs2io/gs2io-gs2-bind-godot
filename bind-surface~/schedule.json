@@ -10,7 +10,8 @@
           ],
           "ezType": "Gs2ScheduleEzEvent",
           "iterator": "Events",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -19,7 +20,8 @@
           "namespaceName",
           "eventName"
         ],
-        "ezType": "Gs2ScheduleEzEvent"
+        "ezType": "Gs2ScheduleEzEvent",
+        "session": true
       }
     },
     "Trigger": {
@@ -31,7 +33,8 @@
           ],
           "ezType": "Gs2ScheduleEzTrigger",
           "iterator": "Triggers",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -40,7 +43,8 @@
           "namespaceName",
           "triggerName"
         ],
-        "ezType": "Gs2ScheduleEzTrigger"
+        "ezType": "Gs2ScheduleEzTrigger",
+        "session": true
       }
     }
   },

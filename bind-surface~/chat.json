@@ -4,6 +4,7 @@
       "domainModel": "User",
       "ezName": "CreateRoom",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Chat:DeleteRoom": {
@@ -11,6 +12,7 @@
       "ezName": "DeleteRoom",
       "loader": "Room",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Chat:Post": {
@@ -21,6 +23,7 @@
         "metadata",
         "category"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Chat:Subscribe": {
@@ -29,8 +32,11 @@
       "loader": "Subscribe",
       "methodName": "subscribe_action",
       "params": [
-        "notificationTypes"
+        "notificationTypes",
+        "password",
+        "ttl"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Chat:Unsubscribe": {
@@ -38,6 +44,7 @@
       "ezName": "Unsubscribe",
       "loader": "Subscribe",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Chat:UpdateNotificationType": {
@@ -47,6 +54,7 @@
       "params": [
         "notificationTypes"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -84,7 +92,8 @@
           ],
           "ezType": "Gs2ChatEzMessage",
           "iterator": "LatestMessages",
-          "limit": true
+          "limit": true,
+          "session": true
         },
         {
           "className": "Gs2BindChatMessageArrayLoader",
@@ -96,7 +105,8 @@
           ],
           "ezType": "Gs2ChatEzMessage",
           "iterator": "Messages",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -107,7 +117,31 @@
           "messageName",
           "password"
         ],
-        "ezType": "Gs2ChatEzMessage"
+        "ezType": "Gs2ChatEzMessage",
+        "session": true
+      }
+    },
+    "PostBan": {
+      "arrays": [
+        {
+          "className": "Gs2BindChatPostBanArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2ChatEzPostBan",
+          "iterator": "PostBans",
+          "limit": true,
+          "session": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindChatPostBanLoader",
+        "ctor": [
+          "namespaceName",
+          "postBanName"
+        ],
+        "ezType": "Gs2ChatEzPostBan",
+        "session": true
       }
     },
     "Room": {
@@ -118,7 +152,8 @@
           "roomName",
           "password"
         ],
-        "ezType": "Gs2ChatEzRoom"
+        "ezType": "Gs2ChatEzRoom",
+        "session": true
       }
     },
     "Subscribe": {
@@ -131,7 +166,8 @@
           ],
           "ezType": "Gs2ChatEzSubscribe",
           "iterator": "Subscribes",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -140,7 +176,8 @@
           "namespaceName",
           "roomName"
         ],
-        "ezType": "Gs2ChatEzSubscribe"
+        "ezType": "Gs2ChatEzSubscribe",
+        "session": true
       }
     },
     "Subscribe.notificationTypes": {
@@ -151,7 +188,8 @@
             "namespaceName",
             "roomName"
           ],
-          "ezType": "Gs2ChatEzNotificationType"
+          "ezType": "Gs2ChatEzNotificationType",
+          "session": true
         }
       ],
       "element": "NotificationType",
@@ -167,7 +205,8 @@
           "kind": "member",
           "name": "notificationTypeCategory"
         },
-        "ezType": "Gs2ChatEzNotificationType"
+        "ezType": "Gs2ChatEzNotificationType",
+        "session": true
       }
     }
   },

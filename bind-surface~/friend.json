@@ -5,6 +5,15 @@
       "ezName": "Accept",
       "loader": "ReceiveFriendRequest",
       "params": [],
+      "session": true,
+      "stampSheet": false
+    },
+    "Gs2Friend:ApplyBlackList": {
+      "domainModel": "BlackList",
+      "ezName": "ApplyBlackList",
+      "loader": "BlackList",
+      "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Friend:DeleteFriend": {
@@ -12,6 +21,7 @@
       "ezName": "DeleteFriend",
       "loader": "FriendUser",
       "params": [],
+      "session": true,
       "stampSheet": false,
       "studioModel": "FriendUser"
     },
@@ -20,6 +30,7 @@
       "ezName": "DeleteRequest",
       "loader": "SendFriendRequest",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Friend:Follow": {
@@ -27,6 +38,7 @@
       "ezName": "Follow",
       "loader": "FollowUser",
       "params": [],
+      "session": true,
       "stampSheet": false,
       "studioModel": "FollowUser"
     },
@@ -37,6 +49,7 @@
       "params": [
         "targetUserId"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Friend:RejectRequest": {
@@ -44,6 +57,7 @@
       "ezName": "Reject",
       "loader": "ReceiveFriendRequest",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Friend:SendRequest": {
@@ -53,6 +67,7 @@
       "params": [
         "withProfile"
       ],
+      "session": true,
       "stampSheet": false,
       "studioModel": "SendFriendRequest"
     },
@@ -61,6 +76,7 @@
       "ezName": "Unfollow",
       "loader": "FollowUser",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Friend:UnregisterBlackList": {
@@ -70,6 +86,7 @@
       "params": [
         "targetUserId"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Friend:UpdateProfile": {
@@ -81,6 +98,7 @@
         "followerProfile",
         "friendProfile"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -91,7 +109,8 @@
         "ctor": [
           "namespaceName"
         ],
-        "ezType": "Gs2FriendEzBlackList"
+        "ezType": "Gs2FriendEzBlackList",
+        "session": true
       }
     },
     "FollowUser": {
@@ -107,7 +126,8 @@
           },
           "ezType": "Gs2FriendEzFollowUser",
           "iterator": "Follows",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -120,7 +140,8 @@
         "defaults": {
           "withProfile": false
         },
-        "ezType": "Gs2FriendEzFollowUser"
+        "ezType": "Gs2FriendEzFollowUser",
+        "session": true
       }
     },
     "FriendUser": {
@@ -136,7 +157,8 @@
           },
           "ezType": "Gs2FriendEzFriendUser",
           "iterator": "Friends",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -149,7 +171,8 @@
         "defaults": {
           "withProfile": false
         },
-        "ezType": "Gs2FriendEzFriendUser"
+        "ezType": "Gs2FriendEzFriendUser",
+        "session": true
       }
     },
     "Profile": {
@@ -158,7 +181,8 @@
         "ctor": [
           "namespaceName"
         ],
-        "ezType": "Gs2FriendEzProfile"
+        "ezType": "Gs2FriendEzProfile",
+        "session": true
       }
     },
     "PublicProfile": {
@@ -184,7 +208,8 @@
           },
           "ezType": "Gs2FriendEzFriendRequest",
           "iterator": "ReceiveRequests",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -193,7 +218,8 @@
           "namespaceName",
           "fromUserId"
         ],
-        "ezType": "Gs2FriendEzFriendRequest"
+        "ezType": "Gs2FriendEzFriendRequest",
+        "session": true
       }
     },
     "SendFriendRequest": {
@@ -209,7 +235,8 @@
           },
           "ezType": "Gs2FriendEzFriendRequest",
           "iterator": "SendRequests",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -218,7 +245,8 @@
           "namespaceName",
           "targetUserId"
         ],
-        "ezType": "Gs2FriendEzFriendRequest"
+        "ezType": "Gs2FriendEzFriendRequest",
+        "session": true
       }
     }
   },

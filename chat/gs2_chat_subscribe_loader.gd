@@ -73,11 +73,13 @@ func subscribe_with_initial_call(callback: Callable) -> Gs2AsyncResult:
 
 
 func subscribe_action(
-	notification_types = null
+	notification_types = null,
+	password = null,
+	ttl = null
 ) -> Gs2AsyncResult:
 	var session = _session
 	var target = _ez.chat.namespace_(namespace_name).me(session).subscribe(room_name)
-	var result: Gs2AsyncResult = await target.subscribe(notification_types)
+	var result: Gs2AsyncResult = await target.subscribe(notification_types, password, ttl)
 	if result.error != null:
 		return result
 	return result

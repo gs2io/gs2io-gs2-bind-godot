@@ -5,6 +5,7 @@
       "ezName": "ApplyRankCap",
       "loader": "Status",
       "params": [],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -94,7 +95,8 @@
           ],
           "ezType": "Gs2GradeEzStatus",
           "iterator": "Statuses",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -104,7 +106,8 @@
           "gradeName",
           "propertyId"
         ],
-        "ezType": "Gs2GradeEzStatus"
+        "ezType": "Gs2GradeEzStatus",
+        "session": true
       }
     }
   },

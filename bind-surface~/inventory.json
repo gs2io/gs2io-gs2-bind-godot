@@ -7,6 +7,7 @@
       "params": [
         "consumeCount"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Inventory:ConsumeItemSet": {
@@ -16,12 +17,14 @@
       "params": [
         "consumeCount"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Inventory:ConsumeSimpleItems": {
       "domainModel": "SimpleInventory",
       "ezName": "ConsumeSimpleItems",
       "loader": null,
+      "session": true,
       "stampSheet": false
     }
   },
@@ -57,7 +60,8 @@
           ],
           "ezType": "Gs2InventoryEzBigItem",
           "iterator": "BigItems",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -67,7 +71,8 @@
           "inventoryName",
           "itemName"
         ],
-        "ezType": "Gs2InventoryEzBigItem"
+        "ezType": "Gs2InventoryEzBigItem",
+        "session": true
       }
     },
     "BigItemModel": {
@@ -102,7 +107,8 @@
           ],
           "ezType": "Gs2InventoryEzInventory",
           "iterator": "Inventories",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -111,7 +117,8 @@
           "namespaceName",
           "inventoryName"
         ],
-        "ezType": "Gs2InventoryEzInventory"
+        "ezType": "Gs2InventoryEzInventory",
+        "session": true
       }
     },
     "InventoryModel": {
@@ -168,7 +175,8 @@
           ],
           "ezType": "Gs2InventoryEzItemSet",
           "iterator": "ItemSets",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -179,7 +187,8 @@
           "itemName",
           "itemSetName"
         ],
-        "ezType": "Gs2InventoryEzItemSet"
+        "ezType": "Gs2InventoryEzItemSet",
+        "session": true
       }
     },
     "SimpleInventoryModel": {
@@ -213,7 +222,8 @@
           ],
           "ezType": "Gs2InventoryEzSimpleItem",
           "iterator": "SimpleItems",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -223,7 +233,8 @@
           "inventoryName",
           "itemName"
         ],
-        "ezType": "Gs2InventoryEzSimpleItem"
+        "ezType": "Gs2InventoryEzSimpleItem",
+        "session": true
       }
     },
     "SimpleItemModel": {

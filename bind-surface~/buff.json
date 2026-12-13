@@ -4,6 +4,7 @@
       "domainModel": "Buff",
       "ezName": "ApplyBuff",
       "loader": null,
+      "session": true,
       "stampSheet": false
     }
   },

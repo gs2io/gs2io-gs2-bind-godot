@@ -5,6 +5,7 @@
       "ezName": "Prediction",
       "loader": "Status",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Idle:Receive": {
@@ -12,6 +13,7 @@
       "ezName": "Receive",
       "loader": "CategoryModel",
       "params": [],
+      "session": true,
       "stampSheet": true,
       "studioModel": "CategoryModel"
     }
@@ -103,7 +105,8 @@
           ],
           "ezType": "Gs2IdleEzStatus",
           "iterator": "Statuses",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -112,7 +115,8 @@
           "namespaceName",
           "categoryName"
         ],
-        "ezType": "Gs2IdleEzStatus"
+        "ezType": "Gs2IdleEzStatus",
+        "session": true
       }
     }
   },

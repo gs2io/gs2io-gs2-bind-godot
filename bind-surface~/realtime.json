@@ -4,6 +4,7 @@
       "domainModel": null,
       "ezName": "Now",
       "loader": null,
+      "session": true,
       "stampSheet": false
     }
   },

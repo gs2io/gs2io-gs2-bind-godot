@@ -8,6 +8,7 @@
         "eventName",
         "args"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2StateMachine:ExitStateMachine": {
@@ -15,6 +16,7 @@
       "ezName": "Exit",
       "loader": "Status",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2StateMachine:Report": {
@@ -24,6 +26,7 @@
       "params": [
         "events"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -38,7 +41,8 @@
           ],
           "ezType": "Gs2StateMachineEzStatus",
           "iterator": "Statuses",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -47,7 +51,8 @@
           "namespaceName",
           "statusName"
         ],
-        "ezType": "Gs2StateMachineEzStatus"
+        "ezType": "Gs2StateMachineEzStatus",
+        "session": true
       }
     },
     "Status.randomStatus.used": {
@@ -58,7 +63,8 @@
             "namespaceName",
             "statusName"
           ],
-          "ezType": "Gs2StateMachineEzRandomUsed"
+          "ezType": "Gs2StateMachineEzRandomUsed",
+          "session": true
         }
       ],
       "element": "RandomUsed",
@@ -74,7 +80,8 @@
           "kind": "member",
           "name": "randomUsedCategory"
         },
-        "ezType": "Gs2StateMachineEzRandomUsed"
+        "ezType": "Gs2StateMachineEzRandomUsed",
+        "session": true
       }
     },
     "Status.stacks": {
@@ -85,7 +92,8 @@
             "namespaceName",
             "statusName"
           ],
-          "ezType": "Gs2StateMachineEzStackEntry"
+          "ezType": "Gs2StateMachineEzStackEntry",
+          "session": true
         }
       ],
       "element": "StackEntry",
@@ -101,7 +109,8 @@
           "kind": "index",
           "name": "stackEntryIndex"
         },
-        "ezType": "Gs2StateMachineEzStackEntry"
+        "ezType": "Gs2StateMachineEzStackEntry",
+        "session": true
       }
     },
     "Status.variables": {
@@ -112,7 +121,8 @@
             "namespaceName",
             "statusName"
           ],
-          "ezType": "Gs2StateMachineEzVariable"
+          "ezType": "Gs2StateMachineEzVariable",
+          "session": true
         }
       ],
       "element": "Variable",
@@ -128,7 +138,8 @@
           "kind": "index",
           "name": "variableIndex"
         },
-        "ezType": "Gs2StateMachineEzVariable"
+        "ezType": "Gs2StateMachineEzVariable",
+        "session": true
       }
     }
   },

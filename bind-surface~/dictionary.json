@@ -4,12 +4,14 @@
       "domainModel": "User",
       "ezName": "AddLikes",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Dictionary:DeleteLikes": {
       "domainModel": "User",
       "ezName": "DeleteLikes",
       "loader": null,
+      "session": true,
       "stampSheet": false
     }
   },
@@ -23,7 +25,8 @@
           ],
           "ezType": "Gs2DictionaryEzEntry",
           "iterator": "Entries",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -32,7 +35,8 @@
           "namespaceName",
           "entryModelName"
         ],
-        "ezType": "Gs2DictionaryEzEntry"
+        "ezType": "Gs2DictionaryEzEntry",
+        "session": true
       }
     },
     "EntryModel": {
@@ -65,7 +69,8 @@
           ],
           "ezType": "Gs2DictionaryEzLike",
           "iterator": "Likes",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -74,7 +79,8 @@
           "namespaceName",
           "entryModelName"
         ],
-        "ezType": "Gs2DictionaryEzLike"
+        "ezType": "Gs2DictionaryEzLike",
+        "session": true
       }
     }
   },

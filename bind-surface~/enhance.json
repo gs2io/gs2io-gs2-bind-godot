@@ -5,6 +5,7 @@
       "ezName": "DeleteProgress",
       "loader": "Progress",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Enhance:DirectEnhance": {
@@ -16,6 +17,7 @@
         "materials",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "RateModel"
     },
@@ -26,6 +28,7 @@
       "params": [
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "RateModel"
     },
@@ -39,6 +42,7 @@
         "force",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "RateModel"
     },
@@ -53,6 +57,7 @@
         "recipeMaterials",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "RateModel"
     }
@@ -64,7 +69,8 @@
         "ctor": [
           "namespaceName"
         ],
-        "ezType": "Gs2EnhanceEzProgress"
+        "ezType": "Gs2EnhanceEzProgress",
+        "session": true
       }
     },
     "RateModel": {

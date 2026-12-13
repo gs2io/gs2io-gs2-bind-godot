@@ -11,6 +11,7 @@
         "quantity",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "DisplayItem"
     },
@@ -22,6 +23,7 @@
         "quantity",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "RandomDisplayItem"
     }
@@ -35,7 +37,8 @@
           "showcaseName",
           "displayItemId"
         ],
-        "ezType": "Gs2ShowcaseEzDisplayItem"
+        "ezType": "Gs2ShowcaseEzDisplayItem",
+        "session": true
       }
     },
     "DisplayItem.salesItem.acquireActions": {
@@ -47,7 +50,8 @@
             "showcaseName",
             "displayItemId"
           ],
-          "ezType": "Gs2EzAcquireAction"
+          "ezType": "Gs2EzAcquireAction",
+          "session": true
         }
       ],
       "element": "AcquireAction",
@@ -64,7 +68,8 @@
           "kind": "index",
           "name": "acquireActionIndex"
         },
-        "ezType": "Gs2EzAcquireAction"
+        "ezType": "Gs2EzAcquireAction",
+        "session": true
       }
     },
     "DisplayItem.salesItem.consumeActions": {
@@ -76,7 +81,8 @@
             "showcaseName",
             "displayItemId"
           ],
-          "ezType": "Gs2EzConsumeAction"
+          "ezType": "Gs2EzConsumeAction",
+          "session": true
         }
       ],
       "element": "ConsumeAction",
@@ -93,7 +99,8 @@
           "kind": "index",
           "name": "consumeActionIndex"
         },
-        "ezType": "Gs2EzConsumeAction"
+        "ezType": "Gs2EzConsumeAction",
+        "session": true
       }
     },
     "DisplayItem.salesItem.verifyActions": {
@@ -105,7 +112,8 @@
             "showcaseName",
             "displayItemId"
           ],
-          "ezType": "Gs2EzVerifyAction"
+          "ezType": "Gs2EzVerifyAction",
+          "session": true
         }
       ],
       "element": "VerifyAction",
@@ -122,7 +130,8 @@
           "kind": "index",
           "name": "verifyActionIndex"
         },
-        "ezType": "Gs2EzVerifyAction"
+        "ezType": "Gs2EzVerifyAction",
+        "session": true
       }
     },
     "DisplayItem.salesItemGroup.salesItems": {
@@ -134,7 +143,8 @@
             "showcaseName",
             "displayItemId"
           ],
-          "ezType": "Gs2ShowcaseEzSalesItem"
+          "ezType": "Gs2ShowcaseEzSalesItem",
+          "session": true
         }
       ],
       "element": "SalesItem",
@@ -151,7 +161,8 @@
           "kind": "index",
           "name": "salesItemIndex"
         },
-        "ezType": "Gs2ShowcaseEzSalesItem"
+        "ezType": "Gs2ShowcaseEzSalesItem",
+        "session": true
       }
     },
     "DisplayItem.salesItemGroup.salesItems.acquireActions": {
@@ -164,7 +175,8 @@
             "displayItemId",
             "salesItemIndex"
           ],
-          "ezType": "Gs2EzAcquireAction"
+          "ezType": "Gs2EzAcquireAction",
+          "session": true
         }
       ],
       "element": "AcquireAction",
@@ -182,7 +194,8 @@
           "kind": "index",
           "name": "acquireActionIndex"
         },
-        "ezType": "Gs2EzAcquireAction"
+        "ezType": "Gs2EzAcquireAction",
+        "session": true
       }
     },
     "DisplayItem.salesItemGroup.salesItems.consumeActions": {
@@ -195,7 +208,8 @@
             "displayItemId",
             "salesItemIndex"
           ],
-          "ezType": "Gs2EzConsumeAction"
+          "ezType": "Gs2EzConsumeAction",
+          "session": true
         }
       ],
       "element": "ConsumeAction",
@@ -213,7 +227,8 @@
           "kind": "index",
           "name": "consumeActionIndex"
         },
-        "ezType": "Gs2EzConsumeAction"
+        "ezType": "Gs2EzConsumeAction",
+        "session": true
       }
     },
     "DisplayItem.salesItemGroup.salesItems.verifyActions": {
@@ -226,7 +241,8 @@
             "displayItemId",
             "salesItemIndex"
           ],
-          "ezType": "Gs2EzVerifyAction"
+          "ezType": "Gs2EzVerifyAction",
+          "session": true
         }
       ],
       "element": "VerifyAction",
@@ -244,7 +260,8 @@
           "kind": "index",
           "name": "verifyActionIndex"
         },
-        "ezType": "Gs2EzVerifyAction"
+        "ezType": "Gs2EzVerifyAction",
+        "session": true
       }
     },
     "RandomDisplayItem": {
@@ -257,7 +274,8 @@
           ],
           "ezType": "Gs2ShowcaseEzRandomDisplayItem",
           "iterator": "RandomDisplayItems",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -267,7 +285,8 @@
           "showcaseName",
           "displayItemName"
         ],
-        "ezType": "Gs2ShowcaseEzRandomDisplayItem"
+        "ezType": "Gs2ShowcaseEzRandomDisplayItem",
+        "session": true
       }
     },
     "RandomDisplayItem.acquireActions": {
@@ -279,7 +298,8 @@
             "showcaseName",
             "displayItemName"
           ],
-          "ezType": "Gs2EzAcquireAction"
+          "ezType": "Gs2EzAcquireAction",
+          "session": true
         }
       ],
       "element": "AcquireAction",
@@ -296,7 +316,8 @@
           "kind": "index",
           "name": "acquireActionIndex"
         },
-        "ezType": "Gs2EzAcquireAction"
+        "ezType": "Gs2EzAcquireAction",
+        "session": true
       }
     },
     "RandomDisplayItem.consumeActions": {
@@ -308,7 +329,8 @@
             "showcaseName",
             "displayItemName"
           ],
-          "ezType": "Gs2EzConsumeAction"
+          "ezType": "Gs2EzConsumeAction",
+          "session": true
         }
       ],
       "element": "ConsumeAction",
@@ -325,7 +347,8 @@
           "kind": "index",
           "name": "consumeActionIndex"
         },
-        "ezType": "Gs2EzConsumeAction"
+        "ezType": "Gs2EzConsumeAction",
+        "session": true
       }
     },
     "RandomDisplayItem.verifyActions": {
@@ -337,7 +360,8 @@
             "showcaseName",
             "displayItemName"
           ],
-          "ezType": "Gs2EzVerifyAction"
+          "ezType": "Gs2EzVerifyAction",
+          "session": true
         }
       ],
       "element": "VerifyAction",
@@ -354,7 +378,8 @@
           "kind": "index",
           "name": "verifyActionIndex"
         },
-        "ezType": "Gs2EzVerifyAction"
+        "ezType": "Gs2EzVerifyAction",
+        "session": true
       }
     },
     "Showcase": {
@@ -364,7 +389,8 @@
           "namespaceName",
           "showcaseName"
         ],
-        "ezType": "Gs2ShowcaseEzShowcase"
+        "ezType": "Gs2ShowcaseEzShowcase",
+        "session": true
       }
     },
     "Showcase.displayItems": {
@@ -375,7 +401,8 @@
             "namespaceName",
             "showcaseName"
           ],
-          "ezType": "Gs2ShowcaseEzDisplayItem"
+          "ezType": "Gs2ShowcaseEzDisplayItem",
+          "session": true
         }
       ],
       "element": "DisplayItem",
@@ -391,7 +418,8 @@
           "kind": "index",
           "name": "displayItemIndex"
         },
-        "ezType": "Gs2ShowcaseEzDisplayItem"
+        "ezType": "Gs2ShowcaseEzDisplayItem",
+        "session": true
       }
     }
   },

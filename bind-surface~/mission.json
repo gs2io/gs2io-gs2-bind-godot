@@ -8,6 +8,7 @@
         "missionTaskNames",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "MissionGroupModel"
     },
@@ -18,6 +19,7 @@
       "params": [
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "MissionTaskModel"
     },
@@ -28,6 +30,7 @@
       "params": [
         "value"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Mission:DeleteCounter": {
@@ -35,6 +38,7 @@
       "ezName": "DeleteCounter",
       "loader": "Counter",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Mission:EvaluateComplete": {
@@ -42,6 +46,7 @@
       "ezName": "EvaluateComplete",
       "loader": "Complete",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Mission:ResetCounter": {
@@ -51,6 +56,7 @@
       "params": [
         "scopes"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -64,7 +70,8 @@
           ],
           "ezType": "Gs2MissionEzComplete",
           "iterator": "Completes",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -73,7 +80,8 @@
           "namespaceName",
           "missionGroupName"
         ],
-        "ezType": "Gs2MissionEzComplete"
+        "ezType": "Gs2MissionEzComplete",
+        "session": true
       }
     },
     "Counter": {
@@ -85,7 +93,8 @@
           ],
           "ezType": "Gs2MissionEzCounter",
           "iterator": "Counters",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -94,7 +103,8 @@
           "namespaceName",
           "counterName"
         ],
-        "ezType": "Gs2MissionEzCounter"
+        "ezType": "Gs2MissionEzCounter",
+        "session": true
       }
     },
     "Counter.values": {
@@ -105,7 +115,8 @@
             "namespaceName",
             "counterName"
           ],
-          "ezType": "Gs2MissionEzScopedValue"
+          "ezType": "Gs2MissionEzScopedValue",
+          "session": true
         }
       ],
       "element": "ScopedValue",
@@ -121,7 +132,8 @@
           "kind": "index",
           "name": "scopedValueIndex"
         },
-        "ezType": "Gs2MissionEzScopedValue"
+        "ezType": "Gs2MissionEzScopedValue",
+        "session": true
       }
     },
     "CounterModel": {
