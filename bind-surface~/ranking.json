@@ -4,12 +4,14 @@
       "domainModel": "RankingCategory",
       "ezName": "PutScore",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Ranking:Subscribe": {
       "domainModel": "RankingCategory",
       "ezName": "Subscribe",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Ranking:Unsubscribe": {
@@ -17,6 +19,7 @@
       "ezName": "Unsubscribe",
       "loader": "SubscribeUser",
       "params": [],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -80,7 +83,8 @@
           ],
           "ezType": "Gs2RankingEzRanking",
           "iterator": "Rankings",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -92,7 +96,8 @@
           "scorerUserId",
           "index"
         ],
-        "ezType": "Gs2RankingEzRanking"
+        "ezType": "Gs2RankingEzRanking",
+        "session": true
       }
     },
     "Score": {
@@ -106,7 +111,8 @@
           ],
           "ezType": "Gs2RankingEzScore",
           "iterator": "Scores",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -117,7 +123,8 @@
           "scorerUserId",
           "uniqueId"
         ],
-        "ezType": "Gs2RankingEzScore"
+        "ezType": "Gs2RankingEzScore",
+        "session": true
       }
     },
     "SubscribeUser": {
@@ -131,7 +138,8 @@
           ],
           "ezType": "Gs2RankingEzSubscribeUser",
           "iterator": "SubscribeUsers",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -142,7 +150,8 @@
           "targetUserId",
           "additionalScopeName"
         ],
-        "ezType": "Gs2RankingEzSubscribeUser"
+        "ezType": "Gs2RankingEzSubscribeUser",
+        "session": true
       }
     }
   },

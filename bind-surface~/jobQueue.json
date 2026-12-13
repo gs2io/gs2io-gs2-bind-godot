@@ -4,6 +4,7 @@
       "domainModel": "User",
       "ezName": "Run",
       "loader": null,
+      "session": true,
       "stampSheet": false
     }
   },
@@ -15,7 +16,8 @@
           "namespaceName",
           "jobName"
         ],
-        "ezType": "Gs2JobQueueEzJob"
+        "ezType": "Gs2JobQueueEzJob",
+        "session": true
       }
     },
     "JobResult": {
@@ -26,7 +28,8 @@
           "jobName",
           "tryNumber"
         ],
-        "ezType": "Gs2JobQueueEzJobResult"
+        "ezType": "Gs2JobQueueEzJobResult",
+        "session": true
       }
     }
   },

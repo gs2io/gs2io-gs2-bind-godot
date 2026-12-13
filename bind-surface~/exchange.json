@@ -7,6 +7,7 @@
       "params": [
         "awaitName"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "RateModel"
     },
@@ -18,6 +19,7 @@
         "awaitName",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "RateModel"
     },
@@ -26,6 +28,7 @@
       "ezName": "DeleteAwait",
       "loader": "Await",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Exchange:Exchange": {
@@ -39,6 +42,7 @@
         "count",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "RateModel"
     },
@@ -50,6 +54,7 @@
         "count",
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "IncrementalRateModel"
     }
@@ -65,7 +70,8 @@
           ],
           "ezType": "Gs2ExchangeEzAwait",
           "iterator": "Awaits",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -74,7 +80,8 @@
           "namespaceName",
           "awaitName"
         ],
-        "ezType": "Gs2ExchangeEzAwait"
+        "ezType": "Gs2ExchangeEzAwait",
+        "session": true
       }
     },
     "Await.config": {
@@ -85,7 +92,8 @@
             "namespaceName",
             "awaitName"
           ],
-          "ezType": "Gs2ExchangeEzConfig"
+          "ezType": "Gs2ExchangeEzConfig",
+          "session": true
         }
       ],
       "element": "Config",
@@ -101,7 +109,8 @@
           "kind": "member",
           "name": "configKey"
         },
-        "ezType": "Gs2ExchangeEzConfig"
+        "ezType": "Gs2ExchangeEzConfig",
+        "session": true
       }
     },
     "IncrementalRateModel": {

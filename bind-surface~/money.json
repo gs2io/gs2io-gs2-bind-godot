@@ -8,6 +8,7 @@
         "count",
         "paidOnly"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -19,7 +20,8 @@
           "namespaceName",
           "slot"
         ],
-        "ezType": "Gs2MoneyEzWallet"
+        "ezType": "Gs2MoneyEzWallet",
+        "session": true
       }
     }
   },

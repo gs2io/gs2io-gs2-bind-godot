@@ -4,18 +4,21 @@
       "domainModel": "ClusterRankingSeason",
       "ezName": "PutClusterRanking",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Ranking2:PutGlobalRankingScore": {
       "domainModel": "GlobalRankingSeason",
       "ezName": "PutGlobalRanking",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Ranking2:PutSubscribeRankingScore": {
       "domainModel": "SubscribeRankingSeason",
       "ezName": "PutSubscribeRanking",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Ranking2:ReceiveClusterRankingReceivedReward": {
@@ -25,6 +28,7 @@
       "params": [
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "ClusterRankingReceivedReward"
     },
@@ -35,6 +39,7 @@
       "params": [
         "config"
       ],
+      "session": true,
       "stampSheet": true,
       "studioModel": "GlobalRankingReceivedReward"
     }
@@ -52,7 +57,8 @@
           ],
           "ezType": "Gs2Ranking2EzClusterRankingData",
           "iterator": "ClusterRankings",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -64,7 +70,8 @@
           "scorerUserId",
           "season"
         ],
-        "ezType": "Gs2Ranking2EzClusterRankingData"
+        "ezType": "Gs2Ranking2EzClusterRankingData",
+        "session": true
       }
     },
     "ClusterRankingModel": {
@@ -156,7 +163,8 @@
           ],
           "ezType": "Gs2Ranking2EzClusterRankingReceivedReward",
           "iterator": "ClusterRankingReceivedRewards",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -167,7 +175,8 @@
           "clusterName",
           "season"
         ],
-        "ezType": "Gs2Ranking2EzClusterRankingReceivedReward"
+        "ezType": "Gs2Ranking2EzClusterRankingReceivedReward",
+        "session": true
       }
     },
     "ClusterRankingScore": {
@@ -182,7 +191,8 @@
           ],
           "ezType": "Gs2Ranking2EzClusterRankingScore",
           "iterator": "ClusterRankingScores",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -193,7 +203,8 @@
           "clusterName",
           "season"
         ],
-        "ezType": "Gs2Ranking2EzClusterRankingScore"
+        "ezType": "Gs2Ranking2EzClusterRankingScore",
+        "session": true
       }
     },
     "GlobalRankingData": {
@@ -207,7 +218,8 @@
           ],
           "ezType": "Gs2Ranking2EzGlobalRankingData",
           "iterator": "GlobalRankings",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -218,7 +230,8 @@
           "scorerUserId",
           "season"
         ],
-        "ezType": "Gs2Ranking2EzGlobalRankingData"
+        "ezType": "Gs2Ranking2EzGlobalRankingData",
+        "session": true
       }
     },
     "GlobalRankingModel": {
@@ -309,7 +322,8 @@
           ],
           "ezType": "Gs2Ranking2EzGlobalRankingReceivedReward",
           "iterator": "GlobalRankingReceivedRewards",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -319,7 +333,8 @@
           "rankingName",
           "season"
         ],
-        "ezType": "Gs2Ranking2EzGlobalRankingReceivedReward"
+        "ezType": "Gs2Ranking2EzGlobalRankingReceivedReward",
+        "session": true
       }
     },
     "GlobalRankingScore": {
@@ -333,7 +348,8 @@
           ],
           "ezType": "Gs2Ranking2EzGlobalRankingScore",
           "iterator": "GlobalRankingScores",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -343,7 +359,8 @@
           "rankingName",
           "season"
         ],
-        "ezType": "Gs2Ranking2EzGlobalRankingScore"
+        "ezType": "Gs2Ranking2EzGlobalRankingScore",
+        "session": true
       }
     },
     "SubscribeRankingData": {
@@ -357,7 +374,8 @@
           ],
           "ezType": "Gs2Ranking2EzSubscribeRankingData",
           "iterator": "SubscribeRankings",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -368,7 +386,8 @@
           "scorerUserId",
           "season"
         ],
-        "ezType": "Gs2Ranking2EzSubscribeRankingData"
+        "ezType": "Gs2Ranking2EzSubscribeRankingData",
+        "session": true
       }
     },
     "SubscribeRankingModel": {
@@ -403,7 +422,8 @@
           ],
           "ezType": "Gs2Ranking2EzSubscribeRankingScore",
           "iterator": "SubscribeRankingScores",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -413,7 +433,8 @@
           "rankingName",
           "season"
         ],
-        "ezType": "Gs2Ranking2EzSubscribeRankingScore"
+        "ezType": "Gs2Ranking2EzSubscribeRankingScore",
+        "session": true
       }
     },
     "SubscribeUser": {
@@ -426,7 +447,8 @@
           ],
           "ezType": "Gs2Ranking2EzSubscribeUser",
           "iterator": "Subscribes",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -436,7 +458,8 @@
           "rankingName",
           "targetUserId"
         ],
-        "ezType": "Gs2Ranking2EzSubscribeUser"
+        "ezType": "Gs2Ranking2EzSubscribeUser",
+        "session": true
       }
     }
   },

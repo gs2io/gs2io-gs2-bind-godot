@@ -25,6 +25,7 @@
       "params": [
         "userIdentifier"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Account:CreateTakeOver": {
@@ -35,6 +36,7 @@
         "userIdentifier",
         "password"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Account:CreateTakeOverOpenIdConnect": {
@@ -44,6 +46,7 @@
       "params": [
         "idToken"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Account:DeletePlatformId": {
@@ -51,12 +54,14 @@
       "ezName": "DeletePlatformIdSetting",
       "loader": "PlatformId",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Account:DeleteTakeOver": {
       "domainModel": "Account",
       "ezName": "DeleteTakeOverSetting",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Account:DoTakeOver": {
@@ -78,12 +83,14 @@
       "params": [
         "userIdentifier"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Account:IssueTakeOverCode": {
       "domainModel": "Account",
       "ezName": "IssueTakeOverCode",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Account:PreviewTakeOver": {
@@ -102,6 +109,7 @@
       "domainModel": "Account",
       "ezName": "RequestDeletion",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Account:UpdateTakeOver": {
@@ -112,6 +120,7 @@
         "oldPassword",
         "password"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -125,7 +134,8 @@
           ],
           "ezType": "Gs2AccountEzPlatformId",
           "iterator": "PlatformIds",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -134,7 +144,8 @@
           "namespaceName",
           "type"
         ],
-        "ezType": "Gs2AccountEzPlatformId"
+        "ezType": "Gs2AccountEzPlatformId",
+        "session": true
       }
     },
     "TakeOver": {
@@ -146,7 +157,8 @@
           ],
           "ezType": "Gs2AccountEzTakeOver",
           "iterator": "TakeOvers",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -155,7 +167,8 @@
           "namespaceName",
           "type"
         ],
-        "ezType": "Gs2AccountEzTakeOver"
+        "ezType": "Gs2AccountEzTakeOver",
+        "session": true
       }
     }
   },

@@ -4,6 +4,7 @@
       "domainModel": "User",
       "ezName": "BatchRead",
       "loader": null,
+      "session": true,
       "stampSheet": true,
       "studioModel": "Namespace"
     },
@@ -12,6 +13,7 @@
       "ezName": "Delete",
       "loader": "Message",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Inbox:ReadMessage": {
@@ -19,6 +21,7 @@
       "ezName": "Read",
       "loader": "Message",
       "params": [],
+      "session": true,
       "stampSheet": true,
       "studioModel": "Namespace"
     },
@@ -26,6 +29,7 @@
       "domainModel": "User",
       "ezName": "ReceiveGlobalMessage",
       "loader": null,
+      "session": true,
       "stampSheet": false
     }
   },
@@ -40,7 +44,8 @@
           ],
           "ezType": "Gs2InboxEzMessage",
           "iterator": "Messages",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -49,7 +54,8 @@
           "namespaceName",
           "messageName"
         ],
-        "ezType": "Gs2InboxEzMessage"
+        "ezType": "Gs2InboxEzMessage",
+        "session": true
       }
     },
     "Message.readAcquireActions": {
@@ -60,7 +66,8 @@
             "namespaceName",
             "messageName"
           ],
-          "ezType": "Gs2EzAcquireAction"
+          "ezType": "Gs2EzAcquireAction",
+          "session": true
         }
       ],
       "element": "AcquireAction",
@@ -76,7 +83,8 @@
           "kind": "index",
           "name": "acquireActionIndex"
         },
-        "ezType": "Gs2EzAcquireAction"
+        "ezType": "Gs2EzAcquireAction",
+        "session": true
       }
     }
   },

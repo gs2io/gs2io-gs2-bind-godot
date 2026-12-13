@@ -8,6 +8,7 @@
         "countUpValue",
         "maxValue"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -22,7 +23,8 @@
           ],
           "ezType": "Gs2LimitEzCounter",
           "iterator": "Counters",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -32,7 +34,8 @@
           "limitName",
           "counterName"
         ],
-        "ezType": "Gs2LimitEzCounter"
+        "ezType": "Gs2LimitEzCounter",
+        "session": true
       }
     },
     "LimitModel": {

@@ -7,12 +7,14 @@
       "params": [
         "version"
       ],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Version:CheckVersion": {
       "domainModel": "Checker",
       "ezName": "CheckVersion",
       "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Version:DeleteAcceptVersion": {
@@ -20,6 +22,7 @@
       "ezName": "Delete",
       "loader": "AcceptVersion",
       "params": [],
+      "session": true,
       "stampSheet": false
     },
     "Gs2Version:Reject": {
@@ -29,6 +32,7 @@
       "params": [
         "version"
       ],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -42,7 +46,8 @@
           ],
           "ezType": "Gs2VersionEzAcceptVersion",
           "iterator": "AcceptVersions",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -51,7 +56,8 @@
           "namespaceName",
           "versionName"
         ],
-        "ezType": "Gs2VersionEzAcceptVersion"
+        "ezType": "Gs2VersionEzAcceptVersion",
+        "session": true
       }
     },
     "VersionModel": {

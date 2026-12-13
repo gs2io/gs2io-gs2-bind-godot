@@ -5,6 +5,7 @@
       "ezName": "ResetBox",
       "loader": "BoxItems",
       "params": [],
+      "session": true,
       "stampSheet": false
     }
   },
@@ -18,7 +19,8 @@
           ],
           "ezType": "Gs2LotteryEzBoxItems",
           "iterator": "Boxes",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ],
       "standalone": {
@@ -27,7 +29,8 @@
           "namespaceName",
           "prizeTableName"
         ],
-        "ezType": "Gs2LotteryEzBoxItems"
+        "ezType": "Gs2LotteryEzBoxItems",
+        "session": true
       }
     },
     "BoxItems.items": {
@@ -38,7 +41,8 @@
             "namespaceName",
             "prizeTableName"
           ],
-          "ezType": "Gs2LotteryEzBoxItem"
+          "ezType": "Gs2LotteryEzBoxItem",
+          "session": true
         }
       ],
       "element": "BoxItem",
@@ -54,7 +58,8 @@
           "kind": "index",
           "name": "boxItemIndex"
         },
-        "ezType": "Gs2LotteryEzBoxItem"
+        "ezType": "Gs2LotteryEzBoxItem",
+        "session": true
       }
     },
     "BoxItems.items.acquireActions": {
@@ -66,7 +71,8 @@
             "prizeTableName",
             "boxItemIndex"
           ],
-          "ezType": "Gs2EzAcquireAction"
+          "ezType": "Gs2EzAcquireAction",
+          "session": true
         }
       ],
       "element": "AcquireAction",
@@ -83,7 +89,8 @@
           "kind": "index",
           "name": "acquireActionIndex"
         },
-        "ezType": "Gs2EzAcquireAction"
+        "ezType": "Gs2EzAcquireAction",
+        "session": true
       }
     },
     "LotteryModel": {
@@ -117,7 +124,8 @@
           ],
           "ezType": "Gs2LotteryEzProbability",
           "iterator": "Probabilities",
-          "limit": true
+          "limit": true,
+          "session": true
         }
       ]
     }
