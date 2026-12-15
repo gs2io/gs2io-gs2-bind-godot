@@ -1,5 +1,13 @@
 {
   "actions": {
+    "Gs2StateMachine:DeleteStatus": {
+      "domainModel": "Status",
+      "ezName": "Delete",
+      "loader": "Status",
+      "params": [],
+      "session": true,
+      "stampSheet": false
+    },
     "Gs2StateMachine:Emit": {
       "domainModel": "Status",
       "ezName": "Emit",
