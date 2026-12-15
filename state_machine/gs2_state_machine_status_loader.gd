@@ -72,6 +72,16 @@ func subscribe_with_initial_call(callback: Callable) -> Gs2AsyncResult:
 
 
 
+func delete(
+) -> Gs2AsyncResult:
+	var session = _session
+	var target = _ez.state_machine.namespace_(namespace_name).me(session).status(status_name)
+	var result: Gs2AsyncResult = await target.delete()
+	if result.error != null:
+		return result
+	return result
+
+
 func emit(
 	event_name,
 	args = null
