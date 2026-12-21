@@ -1,0 +1,162 @@
+{
+  "actions": {
+    "Gs2GlobalCounter:ReceiveReward": {
+      "domainModel": "User",
+      "ezName": "ReceiveReward",
+      "loader": "CounterModel",
+      "params": [
+        "threshold",
+        "targetId",
+        "config"
+      ],
+      "session": true,
+      "stampSheet": true,
+      "studioModel": "CounterModel"
+    }
+  },
+  "loaders": {
+    "Contribution": {
+      "arrays": [
+        {
+          "className": "Gs2BindGlobalCounterContributionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "counterName"
+          ],
+          "ezType": "Gs2GlobalCounterEzContribution",
+          "iterator": "Contributions",
+          "limit": true,
+          "session": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGlobalCounterContributionLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName",
+          "targetId",
+          "season"
+        ],
+        "ezType": "Gs2GlobalCounterEzContribution",
+        "session": true
+      }
+    },
+    "Counter": {
+      "standalone": {
+        "className": "Gs2BindGlobalCounterCounterLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName",
+          "targetId",
+          "season"
+        ],
+        "ezType": "Gs2GlobalCounterEzCounter"
+      }
+    },
+    "CounterModel": {
+      "arrays": [
+        {
+          "className": "Gs2BindGlobalCounterCounterModelArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2GlobalCounterEzCounterModel",
+          "iterator": "CounterModels",
+          "limit": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGlobalCounterCounterModelLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName"
+        ],
+        "ezType": "Gs2GlobalCounterEzCounterModel"
+      }
+    },
+    "CounterModel.rewards": {
+      "arrays": [
+        {
+          "className": "Gs2BindGlobalCounterCounterModelCounterRewardArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "counterName"
+          ],
+          "ezType": "Gs2GlobalCounterEzCounterReward"
+        }
+      ],
+      "element": "CounterReward",
+      "parent": "CounterModel",
+      "standalone": {
+        "className": "Gs2BindGlobalCounterCounterModelCounterRewardLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName",
+          "counterRewardThreshold"
+        ],
+        "elementKey": {
+          "kind": "member",
+          "name": "counterRewardThreshold"
+        },
+        "ezType": "Gs2GlobalCounterEzCounterReward"
+      }
+    },
+    "CounterModel.rewards.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindGlobalCounterCounterModelCounterRewardAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "counterName",
+            "counterRewardThreshold"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "CounterModel.rewards",
+      "standalone": {
+        "className": "Gs2BindGlobalCounterCounterModelCounterRewardAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName",
+          "counterRewardThreshold",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
+    "ReceivedReward": {
+      "arrays": [
+        {
+          "className": "Gs2BindGlobalCounterReceivedRewardArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "counterName"
+          ],
+          "ezType": "Gs2GlobalCounterEzReceivedReward",
+          "iterator": "ReceivedRewards",
+          "limit": true,
+          "session": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindGlobalCounterReceivedRewardLoader",
+        "ctor": [
+          "namespaceName",
+          "counterName",
+          "targetId",
+          "season"
+        ],
+        "ezType": "Gs2GlobalCounterEzReceivedReward",
+        "session": true
+      }
+    }
+  },
+  "service": "globalCounter",
+  "unhostedActions": []
+}
