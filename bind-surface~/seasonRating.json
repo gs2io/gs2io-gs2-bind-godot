@@ -1,5 +1,16 @@
 {
   "actions": {
+    "Gs2SeasonRating:ReceiveSeasonReward": {
+      "domainModel": "ReceivedSeasonReward",
+      "ezName": "ReceiveSeasonReward",
+      "loader": "SeasonModel",
+      "params": [
+        "config"
+      ],
+      "session": true,
+      "stampSheet": true,
+      "studioModel": "SeasonModel"
+    },
     "Gs2SeasonRating:Vote": {
       "domainModel": "Namespace",
       "ezName": "Vote",
@@ -25,6 +36,52 @@
           "keyId"
         ],
         "ezType": "Gs2SeasonRatingEzSignedBallot",
+        "session": true
+      }
+    },
+    "Participation": {
+      "arrays": [
+        {
+          "className": "Gs2BindSeasonRatingParticipationArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2SeasonRatingEzParticipation",
+          "iterator": "Participations",
+          "limit": true,
+          "session": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindSeasonRatingParticipationLoader",
+        "ctor": [
+          "namespaceName",
+          "seasonName"
+        ],
+        "ezType": "Gs2SeasonRatingEzParticipation",
+        "session": true
+      }
+    },
+    "ReceivedSeasonReward": {
+      "arrays": [
+        {
+          "className": "Gs2BindSeasonRatingReceivedSeasonRewardArrayLoader",
+          "ctor": [
+            "namespaceName"
+          ],
+          "ezType": "Gs2SeasonRatingEzReceivedSeasonReward",
+          "iterator": "ReceivedSeasonRewards",
+          "limit": true,
+          "session": true
+        }
+      ],
+      "standalone": {
+        "className": "Gs2BindSeasonRatingReceivedSeasonRewardLoader",
+        "ctor": [
+          "namespaceName",
+          "seasonName"
+        ],
+        "ezType": "Gs2SeasonRatingEzReceivedSeasonReward",
         "session": true
       }
     },
@@ -74,6 +131,35 @@
           "name": "tierModelIndex"
         },
         "ezType": "Gs2SeasonRatingEzTierModel"
+      }
+    },
+    "SeasonModel.tiers.rewardAcquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindSeasonRatingSeasonModelTierModelAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "seasonName",
+            "tierModelIndex"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "SeasonModel.tiers",
+      "standalone": {
+        "className": "Gs2BindSeasonRatingSeasonModelTierModelAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "seasonName",
+          "tierModelIndex",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
       }
     }
   },
