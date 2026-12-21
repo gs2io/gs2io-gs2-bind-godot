@@ -66,3 +66,17 @@ func subscribe_with_initial_call(callback: Callable) -> Gs2AsyncResult:
 	callback.call(initial.result)
 	return Gs2AsyncResult.new(sub, null)
 
+
+
+
+func receive_season_reward(
+	session: Variant,
+	config = null
+) -> Gs2AsyncResult:
+	var target = _ez.season_rating.namespace_(namespace_name).me(session).received_season_reward(season_name)
+	var result: Gs2AsyncResult = await target.receive_season_reward(config, true)
+	if result.error != null:
+		return result
+	if result.result != null and result.result.has_method("wait"):
+		return await result.result.wait(true)
+	return result
