@@ -14,7 +14,7 @@
     "url": "https://github.com/gs2io/gs2io-gs2-bind-godot.git"
   },
   "dependencies": {
-    "io.gs2.godot.sdk": "2026.12.27"
+    "io.gs2.godot.sdk": "2026.12.28"
   },
   "scripts": {
     "prepack": "node .circleci/scripts/validate-release.mjs"
