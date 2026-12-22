@@ -20,6 +20,33 @@
         "ezType": "Gs2SerialKeyEzCampaignModel"
       }
     },
+    "CampaignModel.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindSerialKeyCampaignModelAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "campaignModelName"
+          ],
+          "ezType": "Gs2EzAcquireAction"
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "CampaignModel",
+      "standalone": {
+        "className": "Gs2BindSerialKeyCampaignModelAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "campaignModelName",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction"
+      }
+    },
     "SerialKey": {
       "standalone": {
         "className": "Gs2BindSerialKeySerialKeyLoader",
