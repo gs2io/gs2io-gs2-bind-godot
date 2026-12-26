@@ -44,7 +44,8 @@
       "ezName": "AddTakeOverSettingOpenIdConnect",
       "loader": "TakeOver",
       "params": [
-        "idToken"
+        "idToken",
+        "authorizationCode"
       ],
       "session": true,
       "stampSheet": false
@@ -74,6 +75,13 @@
       "domainModel": "Namespace",
       "ezName": "DoTakeOverOpenIdConnect",
       "loader": null,
+      "stampSheet": false
+    },
+    "Gs2Account:ExecuteDeletion": {
+      "domainModel": "Account",
+      "ezName": "ExecuteDeletion",
+      "loader": null,
+      "session": true,
       "stampSheet": false
     },
     "Gs2Account:FindPlatformId": {
@@ -120,6 +128,13 @@
         "oldPassword",
         "password"
       ],
+      "session": true,
+      "stampSheet": false
+    },
+    "Gs2Account:UpdateTakeOverOpenIdConnect": {
+      "domainModel": "Account",
+      "ezName": "UpdateTakeOverSettingOpenIdConnect",
+      "loader": null,
       "session": true,
       "stampSheet": false
     }
@@ -180,9 +195,11 @@
     "DeleteTakeOverSetting",
     "DoTakeOver",
     "DoTakeOverOpenIdConnect",
+    "ExecuteDeletion",
     "IssueTakeOverCode",
     "PreviewTakeOver",
     "PreviewTakeOverOpenIdConnect",
-    "RequestDeletion"
+    "RequestDeletion",
+    "UpdateTakeOverSettingOpenIdConnect"
   ]
 }
