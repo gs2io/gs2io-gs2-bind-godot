@@ -85,11 +85,12 @@ func add_take_over_setting(
 
 
 func add_take_over_setting_open_id_connect(
-	id_token
+	id_token,
+	authorization_code = null
 ) -> Gs2AsyncResult:
 	var session = _session
 	var target = _ez.account.namespace_(namespace_name).me(session).take_over(type)
-	var result: Gs2AsyncResult = await target.add_take_over_setting_open_id_connect(id_token)
+	var result: Gs2AsyncResult = await target.add_take_over_setting_open_id_connect(id_token, authorization_code)
 	if result.error != null:
 		return result
 	return result

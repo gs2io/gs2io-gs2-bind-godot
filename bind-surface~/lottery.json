@@ -127,7 +127,48 @@
           "limit": true,
           "session": true
         }
-      ]
+      ],
+      "standalone": {
+        "className": "Gs2BindLotteryProbabilityLoader",
+        "ctor": [
+          "namespaceName",
+          "lotteryName",
+          "prizeId"
+        ],
+        "ezType": "Gs2LotteryEzProbability",
+        "session": true
+      }
+    },
+    "Probability.prize.acquireActions": {
+      "arrays": [
+        {
+          "className": "Gs2BindLotteryProbabilityDrawnPrizeAcquireActionArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "lotteryName",
+            "prizeId"
+          ],
+          "ezType": "Gs2EzAcquireAction",
+          "session": true
+        }
+      ],
+      "element": "AcquireAction",
+      "parent": "Probability.prize",
+      "standalone": {
+        "className": "Gs2BindLotteryProbabilityDrawnPrizeAcquireActionLoader",
+        "ctor": [
+          "namespaceName",
+          "lotteryName",
+          "prizeId",
+          "acquireActionIndex"
+        ],
+        "elementKey": {
+          "kind": "index",
+          "name": "acquireActionIndex"
+        },
+        "ezType": "Gs2EzAcquireAction",
+        "session": true
+      }
     }
   },
   "service": "lottery",
