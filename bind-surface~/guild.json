@@ -148,6 +148,31 @@
   },
   "loaders": {
     "Guild": {
+      "arrays": [
+        {
+          "className": "Gs2BindGuildGuildArrayLoader",
+          "ctor": [
+            "namespaceName",
+            "guildModelName",
+            "displayName",
+            "attributes1",
+            "attributes2",
+            "attributes3",
+            "attributes4",
+            "attributes5",
+            "joinPolicies",
+            "includeFullMembersGuild",
+            "orderBy"
+          ],
+          "defaults": {
+            "orderBy": "number_of_players"
+          },
+          "ezType": "Gs2GuildEzGuild",
+          "iterator": "SearchGuilds",
+          "limit": true,
+          "session": true
+        }
+      ],
       "standalone": {
         "className": "Gs2BindGuildGuildLoader",
         "ctor": [
